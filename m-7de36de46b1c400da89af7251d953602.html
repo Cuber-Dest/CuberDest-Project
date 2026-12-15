@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>推论 18.6.3 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="entry">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="index.html#books">目录</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+
+
+<div class="layout"><aside><a href="algebra.html">代数与数论</a>
+<div class="ch"><a href="algebra-chapter-18.html">第十八章 群论</a></div>
+
+<a class="toc"  href="algebra-18-1.html"><span>18.1</span>群与群作用</a>
+
+<a class="toc"  href="algebra-18-2.html"><span>18.2</span>群的同态</a>
+
+<a class="toc"  href="algebra-18-3.html"><span>18.3</span>子群、正规子群与商群</a>
+
+<a class="toc"  href="algebra-18-4.html"><span>18.4</span>群的同构定理</a>
+
+<a class="toc"  href="algebra-18-5.html"><span>18.5</span>群作用与 Sylow 定理</a>
+
+<a class="toc" aria-current="page" href="algebra-18-6.html"><span>18.6</span>对称群</a>
+
+<a class="toc"  href="algebra-18-7.html"><span>18.7</span>交换群</a>
+
+<a class="toc"  href="algebra-18-8.html"><span>18.8</span>可解群</a>
+
+<a class="toc"  href="algebra-18-9.html"><span>18.9</span>习题</a>
+</aside>
+<div class="reader">
+<div class="crumb"><a href="algebra.html">代数与数论</a>
+ / <a href="algebra-part-4.html">代数结构</a>
+ / <a href="algebra-chapter-18.html">群论</a>
+ / § 18.6</div>
+<div class="note"><a href="algebra-18-6.html#algebra-18-6-corollary-1">← 返回原文 · 对称群</a></div>
+<div class="prose"><article class="statement Corollary" id="algebra-18-6-corollary-1"><header><a href="m-7de36de46b1c400da89af7251d953602.html">推论 18.6.3</a> </header><p id="algebra-18-6-paragraph-12">
+    若 <span class="inline" id="algebra-18-6-formula-17"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi></mrow><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span></span> 的不交循环长度为 <span class="inline" id="algebra-18-6-formula-18"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>⋯</mo><mtext> </mtext><mo separator="true">,</mo><msub><mi>r</mi><mi>s</mi></msub></mrow><annotation encoding="application/x-tex">r_1,\cdots,r_s</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">⋯</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">s</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>，则
+    </p><div class="display" id="algebra-18-6-formula-19"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">ord</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>σ</mi><mo stretchy="false">)</mo><mo>=</mo><mi mathvariant="normal">lcm</mi><mo>⁡</mo><mo stretchy="false">(</mo><msub><mi>r</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>⋯</mo><mtext> </mtext><mo separator="true">,</mo><msub><mi>r</mi><mi>s</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">
+        \ord(\sigma)
+        =
+        \lcm(r_1,\cdots,r_s).
+    </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">ord</span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">lcm</span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">⋯</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">s</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></div></article><details id="algebra-18-6-proof-2" open><summary>证明</summary><div><p id="algebra-18-6-paragraph-13">
+    对 <span class="inline" id="algebra-18-6-formula-20"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi></mrow><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span></span> 取 <span class="inline" id="algebra-18-6-formula-21"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span></span></span></span></span> 次幂，相当于对每个不交循环分别取 <span class="inline" id="algebra-18-6-formula-22"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span></span></span></span></span> 次幂. 所以 <span class="inline" id="algebra-18-6-formula-23"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mi>k</mi></msup><mo>=</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">\sigma^k=e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8491em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.03148em;">k</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">e</span></span></span></span></span> 当且仅当每个循环的长度都整除 <span class="inline" id="algebra-18-6-formula-24"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span></span></span></span></span>，而满足这些整除条件的最小正整数正是 <span class="inline" id="algebra-18-6-formula-25"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">lcm</mi><mo>⁡</mo><mo stretchy="false">(</mo><msub><mi>r</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>⋯</mo><mtext> </mtext><mo separator="true">,</mo><msub><mi>r</mi><mi>s</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\lcm(r_1,\cdots,r_s)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">lcm</span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">⋯</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">s</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></span>.
+</p><span class="qed">□</span></div></details></div>
+
+
+
+</div></div>
+
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.1 Preview<a href="#">返回顶部 ↑</a></footer>
+</body></html>

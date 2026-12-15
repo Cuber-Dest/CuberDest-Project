@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第二十一章 表示通论 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="read">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="index.html#books">目录</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+
+
+<div class="layout"><aside><a href="algebra.html">代数与数论</a>
+<div class="ch"><a href="algebra-chapter-21.html">第二十一章 表示通论</a></div>
+
+<a class="toc"  href="algebra-21-1.html"><span>21.1</span>群的线性表示</a>
+
+<a class="toc"  href="algebra-21-2.html"><span>21.2</span>特征标理论</a>
+
+<a class="toc"  href="algebra-21-3.html"><span>21.3</span>子群与诱导表示</a>
+
+<a class="toc"  href="algebra-21-4.html"><span>21.4</span>特征标表实例</a>
+</aside>
+<div class="reader">
+<div class="crumb"><a href="algebra.html">代数与数论</a>
+ / <a href="algebra-part-5.html">群表示论</a>
+
+ / 二十一</div>
+
+<div class="prose"><h1 id="algebra-chapter-21-heading-1">表示通论</h1><p id="algebra-chapter-21-paragraph-2">群表示论把抽象的群“线性化”为矩阵（或线性变换）群，从而可以借助线性代数的全部工具研究群的结构与作用. 本章假定 <span class="inline" id="algebra-chapter-21-formula-1"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span></span> 为有限群、基域特征不整除 <span class="inline" id="algebra-chapter-21-formula-2"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>G</mi><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">|G|</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∣</span><span class="mord mathnormal">G</span><span class="mord">∣</span></span></span></span></span>（此时由 Maschke 定理，表示完全可约），建立表示、特征标与诱导表示的基本理论. </p></div>
+
+<div class="localtoc">
+<a class="toc"  href="algebra-21-1.html"><span>21.1</span>群的线性表示</a>
+
+<a class="toc"  href="algebra-21-2.html"><span>21.2</span>特征标理论</a>
+
+<a class="toc"  href="algebra-21-3.html"><span>21.3</span>子群与诱导表示</a>
+
+<a class="toc"  href="algebra-21-4.html"><span>21.4</span>特征标表实例</a>
+</div>
+
+<div class="pager"><a href="algebra-part-5.html">← 第五部分 群表示论</a><a href="algebra-21-1.html">21.1 群的线性表示 →</a></div>
+
+
+
+</div></div>
+
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.1 Preview<a href="#">返回顶部 ↑</a></footer>
+</body></html>

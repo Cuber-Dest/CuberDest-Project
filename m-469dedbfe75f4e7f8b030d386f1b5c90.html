@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>习题 F2 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="entry">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="index.html#books">目录</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+
+
+<div class="layout"><aside><a href="algebra.html">代数与数论</a>
+<div class="ch"><a href="algebra-chapter-14.html">第十四章 内积空间</a></div>
+
+<a class="toc"  href="algebra-14-1.html"><span>14.1</span>内积</a>
+
+<a class="toc"  href="algebra-14-2.html"><span>14.2</span>正交</a>
+
+<a class="toc"  href="algebra-14-3.html"><span>14.3</span>伴随算子</a>
+
+<a class="toc"  href="algebra-14-4.html"><span>14.4</span>谱定理</a>
+
+<a class="toc"  href="algebra-14-5.html"><span>14.5</span>正交算子与酉算子</a>
+
+<a class="toc"  href="algebra-14-6.html"><span>14.6</span>奇异值分解</a>
+
+<a class="toc"  href="algebra-14-7.html"><span>14.7</span>极分解</a>
+
+<a class="toc" aria-current="page" href="algebra-14-8.html"><span>14.8</span>习题</a>
+</aside>
+<div class="reader">
+<div class="crumb"><a href="algebra.html">代数与数论</a>
+ / <a href="algebra-part-3.html">线性代数</a>
+ / <a href="algebra-chapter-14.html">内积空间</a>
+ / § 14.8</div>
+<div class="note"><a href="algebra-14-8.html#algebra-14-8-exercise-46">← 返回原文 · 习题</a></div>
+<div class="prose"><h2 id="algebra-14-8-subsection-6">习题 F（行向量正交的符号矩阵）</h2><p id="algebra-14-8-paragraph-56">设 <span class="inline" id="algebra-14-8-formula-154"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span></span></span></span></span> 为 <span class="inline" id="algebra-14-8-formula-155"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></span> 阶实矩阵，元素均为 <span class="inline" id="algebra-14-8-formula-156"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>±</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\pm1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">±</span><span class="mord">1</span></span></span></span></span>，各行两两正交.</p><div id="algebra-14-8-exercise-46" class="exercise"><a href="m-469dedbfe75f4e7f8b030d386f1b5c90.html">F2)</a><div><p id="algebra-14-8-paragraph-58">证明 <span class="inline" id="algebra-14-8-formula-162"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span></span></span></span></span> 的任一 <span class="inline" id="algebra-14-8-formula-163"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>×</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a\times b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span></span> 全 <span class="inline" id="algebra-14-8-formula-164"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></span> 子矩阵均满足 <span class="inline" id="algebra-14-8-formula-165"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>b</mi><mo>≤</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">ab\le n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8304em;vertical-align:-0.136em;"></span><span class="mord mathnormal">ab</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></span>. 等号成立时，其余各行在这 <span class="inline" id="algebra-14-8-formula-166"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span></span> 列上满足什么条件？
+</p></div></div></div>
+
+
+
+</div></div>
+
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.1 Preview<a href="#">返回顶部 ↑</a></footer>
+</body></html>

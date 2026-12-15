@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>定义 5.2.2 既约剩余系 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="entry">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="index.html#books">目录</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+
+
+<div class="layout"><aside><a href="algebra.html">代数与数论</a>
+<div class="ch"><a href="algebra-chapter-5.html">第五章 同余的基本理论</a></div>
+
+<a class="toc"  href="algebra-5-1.html"><span>5.1</span>同余</a>
+
+<a class="toc" aria-current="page" href="algebra-5-2.html"><span>5.2</span>剩余系</a>
+
+<a class="toc"  href="algebra-5-3.html"><span>5.3</span>Euler–Fermat 定理与 Wilson 定理</a>
+
+<a class="toc"  href="algebra-5-4.html"><span>5.4</span>中国剩余定理</a>
+
+<a class="toc"  href="algebra-5-5.html"><span>5.5</span>一元同余方程通论</a>
+</aside>
+<div class="reader">
+<div class="crumb"><a href="algebra.html">代数与数论</a>
+ / <a href="algebra-part-2.html">初等数论</a>
+ / <a href="algebra-chapter-5.html">同余的基本理论</a>
+ / § 5.2</div>
+<div class="note"><a href="algebra-5-2.html#algebra-5-2-definition-2">← 返回原文 · 剩余系</a></div>
+<div class="prose"><article class="statement Definition" id="algebra-5-2-definition-2"><header><a href="m-ac3edc8043d84280a06f498376181e22.html">定义 5.2.2</a> 既约剩余系</header><p id="algebra-5-2-paragraph-12">
+设 <span class="inline" id="algebra-5-2-formula-10"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">m</span></span></span></span></span> 为正整数. 从模 <span class="inline" id="algebra-5-2-formula-11"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">m</span></span></span></span></span> 的每个与 <span class="inline" id="algebra-5-2-formula-12"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">m</span></span></span></span></span> 互素的剩余类中各取一个代表元，所得集合称为模 <span class="inline" id="algebra-5-2-formula-13"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">m</span></span></span></span></span> 的<strong>既约剩余系</strong>. 其中代表元的个数记作 <span class="inline" id="algebra-5-2-formula-14"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>φ</mi><mo stretchy="false">(</mo><mi>m</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\varphi(m)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">φ</span><span class="mopen">(</span><span class="mord mathnormal">m</span><span class="mclose">)</span></span></span></span></span>，函数 <span class="inline" id="algebra-5-2-formula-15"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>φ</mi></mrow><annotation encoding="application/x-tex">\varphi</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">φ</span></span></span></span></span> 称为 <strong>Euler 函数</strong>. 
+</p></article></div>
+
+
+
+</div></div>
+
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.1 Preview<a href="#">返回顶部 ↑</a></footer>
+</body></html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>注 18.4.11 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="entry">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="index.html#books">目录</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+
+
+<div class="layout"><aside><a href="analysis.html">分析与微分方程</a>
+<div class="ch"><a href="analysis-chapter-18.html">第十八章 线性算子与线性泛函</a></div>
+
+<a class="toc"  href="analysis-18-1.html"><span>18.1</span>有界线性算子</a>
+
+<a class="toc"  href="analysis-18-2.html"><span>18.2</span>Riesz 表示定理及其应用</a>
+
+<a class="toc"  href="analysis-18-3.html"><span>18.3</span>Baire 纲与 Banach 空间基本定理</a>
+
+<a class="toc" aria-current="page" href="analysis-18-4.html"><span>18.4</span>Hahn–Banach定理与分离定理</a>
+
+<a class="toc"  href="analysis-18-5.html"><span>18.5</span>共轭空间、共轭算子与弱收敛</a>
+
+<a class="toc"  href="analysis-18-6.html"><span>18.6</span>有界线性算子的谱</a>
+</aside>
+<div class="reader">
+<div class="crumb"><a href="analysis.html">分析与微分方程</a>
+ / <a href="analysis-part-4.html">泛函分析</a>
+ / <a href="analysis-chapter-18.html">线性算子与线性泛函</a>
+ / § 18.4</div>
+<div class="note"><a href="analysis-18-4.html#analysis-18-4-remark-1">← 返回原文 · Hahn–Banach定理与分离定理</a></div>
+<div class="prose"><article class="statement Remark" id="analysis-18-4-remark-1"><header><a href="m-7bcc15083cc6462a84c9b2a92c7afb57.html">注 18.4.11</a> </header><p id="analysis-18-4-paragraph-80">
+Hahn–Banach定理把一个代数延拓问题转化为几何分离，又反过来使几何问题可以用泛函表达. 取范泛函、湮没子空间、支撑超平面以及弱拓扑中的许多结论，本质上都是这同一个定理的不同侧面. 值得注意的是，整节都没有使用完备性；这与上一节的Baire方法形成鲜明对照. 
+</p></article></div>
+
+
+
+</div></div>
+
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.1 Preview<a href="#">返回顶部 ↑</a></footer>
+</body></html>

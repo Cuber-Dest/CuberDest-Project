@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>代数与数论 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="book">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="index.html#books">目录</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+<section class="narrow"><h1>代数与数论</h1>
+
+
+<a class="toc"  href="algebra-preface.html">前言</a>
+
+
+<h2 class="part-title"><a href="algebra-part-1.html">第一部分 集合论与范畴论初步</a></h2>
+
+<details class="directory"><summary>第一章 集合论</summary>
+<a class="toc" href="algebra-chapter-1.html">本章首页</a>
+<a class="toc"  href="algebra-1-1.html"><span>1.1</span>ZFC 公理</a>
+
+<a class="toc"  href="algebra-1-2.html"><span>1.2</span>等价关系</a>
+
+<a class="toc"  href="algebra-1-3.html"><span>1.3</span>势</a>
+
+<a class="toc"  href="algebra-1-4.html"><span>1.4</span>序</a>
+
+<a class="toc"  href="algebra-1-5.html"><span>1.5</span>超穷归纳</a>
+
+<a class="toc"  href="algebra-1-6.html"><span>1.6</span>选择公理</a>
+
+<a class="toc"  href="algebra-1-7.html"><span>1.7</span>基数</a>
+
+<a class="toc"  href="algebra-1-8.html"><span>1.8</span>Grothendieck 宇宙</a>
+</details>
+
+
+<details class="directory"><summary>第二章 范畴论初步</summary>
+<a class="toc" href="algebra-chapter-2.html">本章首页</a></details>
+
+
+<details class="directory"><summary>第三章 幺半范畴</summary>
+<a class="toc" href="algebra-chapter-3.html">本章首页</a></details>
+
+
+
+<a class="toc"  href="algebra-bib-1.html">集合论与范畴论初步 参考文献</a>
+
+
+
+
+<h2 class="part-title"><a href="algebra-part-2.html">第二部分 初等数论</a></h2>
+
+<details class="directory"><summary>第四章 整数与整除性</summary>
+<a class="toc" href="algebra-chapter-4.html">本章首页</a>
+<a class="toc"  href="algebra-4-1.html"><span>4.1</span>自然数与整数</a>
+
+<a class="toc"  href="algebra-4-2.html"><span>4.2</span>整除与带余除法</a>
+
+<a class="toc"  href="algebra-4-3.html"><span>4.3</span>最大公因数与最小公倍数</a>
+
+<a class="toc"  href="algebra-4-4.html"><span>4.4</span>算术基本定理</a>
+</details>
+
+
+<details class="directory"><summary>第五章 同余的基本理论</summary>
+<a class="toc" href="algebra-chapter-5.html">本章首页</a>
+<a class="toc"  href="algebra-5-1.html"><span>5.1</span>同余</a>
+
+<a class="toc"  href="algebra-5-2.html"><span>5.2</span>剩余系</a>
+
+<a class="toc"  href="algebra-5-3.html"><span>5.3</span>Euler–Fermat 定理与 Wilson 定理</a>
+
+<a class="toc"  href="algebra-5-4.html"><span>5.4</span>中国剩余定理</a>
+
+<a class="toc"  href="algebra-5-5.html"><span>5.5</span>一元同余方程通论</a>
+</details>
+
+
+<details class="directory"><summary>第六章 二次剩余</summary>
+<a class="toc" href="algebra-chapter-6.html">本章首页</a>
+<a class="toc"  href="algebra-6-1.html"><span>6.1</span>二次剩余与 Legendre 符号</a>
+
+<a class="toc"  href="algebra-6-2.html"><span>6.2</span>二次互反律</a>
+
+<a class="toc"  href="algebra-6-3.html"><span>6.3</span>Jacobi 符号</a>
+
+<a class="toc"  href="algebra-6-4.html"><span>6.4</span>高次剩余</a>
+</details>
+
+
+<details class="directory"><summary>第七章 原根与指标</summary>
+<a class="toc" href="algebra-chapter-7.html">本章首页</a>
+<a class="toc"  href="algebra-7-1.html"><span>7.1</span>阶</a>
+
+<a class="toc"  href="algebra-7-2.html"><span>7.2</span>原根</a>
+
+<a class="toc"  href="algebra-7-3.html"><span>7.3</span>指标</a>
+
+<a class="toc"  href="algebra-7-4.html"><span>7.4</span>二项同余方程</a>
+</details>
+
+
+<details class="directory"><summary>第八章 不定方程</summary>
+<a class="toc" href="algebra-chapter-8.html">本章首页</a>
+<a class="toc"  href="algebra-8-1.html"><span>8.1</span>一次不定方程</a>
+
+<a class="toc"  href="algebra-8-2.html"><span>8.2</span>Pythagoras 方程</a>
+
+<a class="toc"  href="algebra-8-3.html"><span>8.3</span>Lagrange 四平方和定理</a>
+
+<a class="toc"  href="algebra-8-4.html"><span>8.4</span>二平方和定理</a>
+
+<a class="toc"  href="algebra-8-5.html"><span>8.5</span>不定方程 ax^2 + by^2 + cz^2 = 0</a>
+
+<a class="toc"  href="algebra-8-6.html"><span>8.6</span>Fermat 大定理 n=3 的情形</a>
+</details>
+
+
+
+<a class="toc"  href="algebra-bib-2.html">初等数论 参考文献</a>
+
+
+
+
+<h2 class="part-title"><a href="algebra-part-3.html">第三部分 线性代数</a></h2>
+
+<details class="directory"><summary>第九章 矩阵论</summary>
+<a class="toc" href="algebra-chapter-9.html">本章首页</a>
+<a class="toc"  href="algebra-9-1.html"><span>9.1</span>线性方程组</a>
+
+<a class="toc"  href="algebra-9-2.html"><span>9.2</span>Gauss 消元</a>
+
+<a class="toc"  href="algebra-9-3.html"><span>9.3</span>方程组解集的结构</a>
+
+<a class="toc"  href="algebra-9-4.html"><span>9.4</span>秩</a>
+
+<a class="toc"  href="algebra-9-5.html"><span>9.5</span>矩阵代数</a>
+
+<a class="toc"  href="algebra-9-6.html"><span>9.6</span>初等矩阵、逆矩阵与分解</a>
+
+<a class="toc"  href="algebra-9-7.html"><span>9.7</span>秩标准形</a>
+
+<a class="toc"  href="algebra-9-8.html"><span>9.8</span>行列式</a>
+
+<a class="toc"  href="algebra-9-9.html"><span>9.9</span>Laplace 展开</a>
+
+<a class="toc"  href="algebra-9-10.html"><span>9.10</span>行列式的应用</a>
+
+<a class="toc"  href="algebra-9-11.html"><span>9.11</span>习题</a>
+</details>
+
+
+<details class="directory"><summary>第十章 多项式</summary>
+<a class="toc" href="algebra-chapter-10.html">本章首页</a>
+<a class="toc"  href="algebra-10-1.html"><span>10.1</span>一元多项式</a>
+
+<a class="toc"  href="algebra-10-2.html"><span>10.2</span>多项式的除法</a>
+
+<a class="toc"  href="algebra-10-3.html"><span>10.3</span>最大公因式</a>
+
+<a class="toc"  href="algebra-10-4.html"><span>10.4</span>多项式的唯一分解</a>
+
+<a class="toc"  href="algebra-10-5.html"><span>10.5</span>重数</a>
+
+<a class="toc"  href="algebra-10-6.html"><span>10.6</span>有理多项式</a>
+
+<a class="toc"  href="algebra-10-7.html"><span>10.7</span>插值法</a>
+
+<a class="toc"  href="algebra-10-8.html"><span>10.8</span>相伴矩阵</a>
+
+<a class="toc"  href="algebra-10-9.html"><span>10.9</span>多元多项式</a>
+
+<a class="toc"  href="algebra-10-10.html"><span>10.10</span>对称多项式</a>
+
+<a class="toc"  href="algebra-10-11.html"><span>10.11</span>结式与判别式</a>
+
+<a class="toc"  href="algebra-10-12.html"><span>10.12</span>习题</a>
+</details>
+
+
+<details class="directory"><summary>第十一章 线性空间与线性映射</summary>
+<a class="toc" href="algebra-chapter-11.html">本章首页</a>
+<a class="toc"  href="algebra-11-1.html"><span>11.1</span>线性空间</a>
+
+<a class="toc"  href="algebra-11-2.html"><span>11.2</span>子空间与生成</a>
+
+<a class="toc"  href="algebra-11-3.html"><span>11.3</span>基</a>
+
+<a class="toc"  href="algebra-11-4.html"><span>11.4</span>坐标</a>
+
+<a class="toc"  href="algebra-11-5.html"><span>11.5</span>线性映射</a>
+
+<a class="toc"  href="algebra-11-6.html"><span>11.6</span>线性映射的矩阵</a>
+
+<a class="toc"  href="algebra-11-7.html"><span>11.7</span>直和与投影</a>
+
+<a class="toc"  href="algebra-11-8.html"><span>11.8</span>商空间</a>
+
+<a class="toc"  href="algebra-11-9.html"><span>11.9</span>对偶空间</a>
+
+<a class="toc"  href="algebra-11-10.html"><span>11.10</span>不变子空间与循环子空间</a>
+
+<a class="toc"  href="algebra-11-11.html"><span>11.11</span>习题</a>
+</details>
+
+
+<details class="directory"><summary>第十二章 相似标准形</summary>
+<a class="toc" href="algebra-chapter-12.html">本章首页</a>
+<a class="toc"  href="algebra-12-1.html"><span>12.1</span>特征值与对角化</a>
+
+<a class="toc"  href="algebra-12-2.html"><span>12.2</span>零化多项式</a>
+
+<a class="toc"  href="algebra-12-3.html"><span>12.3</span>循环子空间与相伴矩阵</a>
+
+<a class="toc"  href="algebra-12-4.html"><span>12.4</span>Smith 标准形</a>
+
+<a class="toc"  href="algebra-12-5.html"><span>12.5</span>有理标准形</a>
+
+<a class="toc"  href="algebra-12-6.html"><span>12.6</span>主分解与根子空间</a>
+
+<a class="toc"  href="algebra-12-7.html"><span>12.7</span>Jordan 标准形</a>
+
+<a class="toc"  href="algebra-12-8.html"><span>12.8</span>矩阵函数</a>
+
+<a class="toc"  href="algebra-12-9.html"><span>12.9</span>习题</a>
+</details>
+
+
+<details class="directory"><summary>第十三章 双线性型</summary>
+<a class="toc" href="algebra-chapter-13.html">本章首页</a>
+<a class="toc"  href="algebra-13-1.html"><span>13.1</span>双线性型</a>
+
+<a class="toc"  href="algebra-13-2.html"><span>13.2</span>对称型</a>
+
+<a class="toc"  href="algebra-13-3.html"><span>13.3</span>二次型</a>
+
+<a class="toc"  href="algebra-13-4.html"><span>13.4</span>对称型的对角化</a>
+
+<a class="toc"  href="algebra-13-5.html"><span>13.5</span>实二次型</a>
+
+<a class="toc"  href="algebra-13-6.html"><span>13.6</span>复对称型与 Hermitian 型</a>
+
+<a class="toc"  href="algebra-13-7.html"><span>13.7</span>辛空间</a>
+
+<a class="toc"  href="algebra-13-8.html"><span>13.8</span>限制、正交补与 Witt 分解</a>
+
+<a class="toc"  href="algebra-13-9.html"><span>13.9</span>习题</a>
+</details>
+
+
+<details class="directory"><summary>第十四章 内积空间</summary>
+<a class="toc" href="algebra-chapter-14.html">本章首页</a>
+<a class="toc"  href="algebra-14-1.html"><span>14.1</span>内积</a>
+
+<a class="toc"  href="algebra-14-2.html"><span>14.2</span>正交</a>
+
+<a class="toc"  href="algebra-14-3.html"><span>14.3</span>伴随算子</a>
+
+<a class="toc"  href="algebra-14-4.html"><span>14.4</span>谱定理</a>
+
+<a class="toc"  href="algebra-14-5.html"><span>14.5</span>正交算子与酉算子</a>
+
+<a class="toc"  href="algebra-14-6.html"><span>14.6</span>奇异值分解</a>
+
+<a class="toc"  href="algebra-14-7.html"><span>14.7</span>极分解</a>
+
+<a class="toc"  href="algebra-14-8.html"><span>14.8</span>习题</a>
+</details>
+
+
+<details class="directory"><summary>第十五章 多重线性代数</summary>
+<a class="toc" href="algebra-chapter-15.html">本章首页</a>
+<a class="toc"  href="algebra-15-1.html"><span>15.1</span>多重线性映射</a>
+
+<a class="toc"  href="algebra-15-2.html"><span>15.2</span>张量积</a>
+
+<a class="toc"  href="algebra-15-3.html"><span>15.3</span>张量积的自然结构</a>
+
+<a class="toc"  href="algebra-15-4.html"><span>15.4</span>张量与坐标变换</a>
+
+<a class="toc"  href="algebra-15-5.html"><span>15.5</span>张量代数</a>
+
+<a class="toc"  href="algebra-15-6.html"><span>15.6</span>对称代数</a>
+
+<a class="toc"  href="algebra-15-7.html"><span>15.7</span>外代数</a>
+
+<a class="toc"  href="algebra-15-8.html"><span>15.8</span>行列式</a>
+
+<a class="toc"  href="algebra-15-9.html"><span>15.9</span>复合矩阵</a>
+
+<a class="toc"  href="algebra-15-10.html"><span>15.10</span>交错形式</a>
+
+<a class="toc"  href="algebra-15-11.html"><span>15.11</span>习题</a>
+</details>
+
+
+
+<a class="toc"  href="algebra-bib-3.html">线性代数 参考文献</a>
+
+
+
+
+<h2 class="part-title"><a href="algebra-part-4.html">第四部分 代数结构</a></h2>
+
+<details class="directory"><summary>第十六章 域论</summary>
+<a class="toc" href="algebra-chapter-16.html">本章首页</a>
+<a class="toc"  href="algebra-16-1.html"><span>16.1</span>域</a>
+
+<a class="toc"  href="algebra-16-2.html"><span>16.2</span>域的同态</a>
+
+<a class="toc"  href="algebra-16-3.html"><span>16.3</span>域的特征</a>
+
+<a class="toc"  href="algebra-16-4.html"><span>16.4</span>域的扩张</a>
+
+<a class="toc"  href="algebra-16-5.html"><span>16.5</span>代数闭包</a>
+
+<a class="toc"  href="algebra-16-6.html"><span>16.6</span>Galois 群</a>
+
+<a class="toc"  href="algebra-16-7.html"><span>16.7</span>习题</a>
+</details>
+
+
+<details class="directory"><summary>第十七章 环论</summary>
+<a class="toc" href="algebra-chapter-17.html">本章首页</a>
+<a class="toc"  href="algebra-17-1.html"><span>17.1</span>环</a>
+
+<a class="toc"  href="algebra-17-2.html"><span>17.2</span>环的同态</a>
+
+<a class="toc"  href="algebra-17-3.html"><span>17.3</span>理想与商环</a>
+
+<a class="toc"  href="algebra-17-4.html"><span>17.4</span>环同态基本定理</a>
+
+<a class="toc"  href="algebra-17-5.html"><span>17.5</span>整环与分式域</a>
+
+<a class="toc"  href="algebra-17-6.html"><span>17.6</span>整环上的因子分解理论</a>
+
+<a class="toc"  href="algebra-17-7.html"><span>17.7</span>Noether 环</a>
+
+<a class="toc"  href="algebra-17-8.html"><span>17.8</span>多项式环</a>
+
+<a class="toc"  href="algebra-17-9.html"><span>17.9</span>代数闭包的存在唯一性</a>
+
+<a class="toc"  href="algebra-17-10.html"><span>17.10</span>习题</a>
+</details>
+
+
+<details class="directory"><summary>第十八章 群论</summary>
+<a class="toc" href="algebra-chapter-18.html">本章首页</a>
+<a class="toc"  href="algebra-18-1.html"><span>18.1</span>群与群作用</a>
+
+<a class="toc"  href="algebra-18-2.html"><span>18.2</span>群的同态</a>
+
+<a class="toc"  href="algebra-18-3.html"><span>18.3</span>子群、正规子群与商群</a>
+
+<a class="toc"  href="algebra-18-4.html"><span>18.4</span>群的同构定理</a>
+
+<a class="toc"  href="algebra-18-5.html"><span>18.5</span>群作用与 Sylow 定理</a>
+
+<a class="toc"  href="algebra-18-6.html"><span>18.6</span>对称群</a>
+
+<a class="toc"  href="algebra-18-7.html"><span>18.7</span>交换群</a>
+
+<a class="toc"  href="algebra-18-8.html"><span>18.8</span>可解群</a>
+
+<a class="toc"  href="algebra-18-9.html"><span>18.9</span>习题</a>
+</details>
+
+
+<details class="directory"><summary>第十九章 模论</summary>
+<a class="toc" href="algebra-chapter-19.html">本章首页</a>
+<a class="toc"  href="algebra-19-1.html"><span>19.1</span>模</a>
+
+<a class="toc"  href="algebra-19-2.html"><span>19.2</span>模的生成、直和与自由模</a>
+
+<a class="toc"  href="algebra-19-3.html"><span>19.3</span>正合列与分裂</a>
+
+<a class="toc"  href="algebra-19-4.html"><span>19.4</span>张量积、双模与换环</a>
+
+<a class="toc"  href="algebra-19-5.html"><span>19.5</span>投射模与半单模</a>
+
+<a class="toc"  href="algebra-19-6.html"><span>19.6</span>主理想整环上的有限生成模</a>
+
+<a class="toc"  href="algebra-19-7.html"><span>19.7</span>习题</a>
+</details>
+
+
+<details class="directory"><summary>第二十章 Galois 理论</summary>
+<a class="toc" href="algebra-chapter-20.html">本章首页</a>
+<a class="toc"  href="algebra-20-1.html"><span>20.1</span>分裂域</a>
+
+<a class="toc"  href="algebra-20-2.html"><span>20.2</span>可分扩张</a>
+
+<a class="toc"  href="algebra-20-3.html"><span>20.3</span>正规扩张</a>
+
+<a class="toc"  href="algebra-20-4.html"><span>20.4</span>Galois 扩张</a>
+
+<a class="toc"  href="algebra-20-5.html"><span>20.5</span>无限 Galois 扩张</a>
+
+<a class="toc"  href="algebra-20-6.html"><span>20.6</span>有限域</a>
+
+<a class="toc"  href="algebra-20-7.html"><span>20.7</span>分圆域</a>
+
+<a class="toc"  href="algebra-20-8.html"><span>20.8</span>一元多项式方程的可解性</a>
+
+<a class="toc"  href="algebra-20-9.html"><span>20.9</span>计算多项式的 Galois 群</a>
+
+<a class="toc"  href="algebra-20-10.html"><span>20.10</span>尺规作图</a>
+
+<a class="toc"  href="algebra-20-11.html"><span>20.11</span>习题</a>
+</details>
+
+
+
+<a class="toc"  href="algebra-bib-4.html">代数结构 参考文献</a>
+
+
+
+
+<h2 class="part-title"><a href="algebra-part-5.html">第五部分 群表示论</a></h2>
+
+<details class="directory"><summary>第二十一章 表示通论</summary>
+<a class="toc" href="algebra-chapter-21.html">本章首页</a>
+<a class="toc"  href="algebra-21-1.html"><span>21.1</span>群的线性表示</a>
+
+<a class="toc"  href="algebra-21-2.html"><span>21.2</span>特征标理论</a>
+
+<a class="toc"  href="algebra-21-3.html"><span>21.3</span>子群与诱导表示</a>
+
+<a class="toc"  href="algebra-21-4.html"><span>21.4</span>特征标表实例</a>
+</details>
+
+
+<details class="directory"><summary>第二十二章 有限群在特征零的表示</summary>
+<a class="toc" href="algebra-chapter-22.html">本章首页</a>
+<a class="toc"  href="algebra-22-1.html"><span>22.1</span>群代数</a>
+
+<a class="toc"  href="algebra-22-2.html"><span>22.2</span>再谈诱导表示</a>
+
+<a class="toc"  href="algebra-22-3.html"><span>22.3</span>诱导表示实例</a>
+</details>
+
+
+
+<a class="toc"  href="algebra-bib-5.html">群表示论 参考文献</a>
+
+
+
+
+<h2 class="part-title"><a href="algebra-part-6.html">第六部分 李群与李代数</a></h2>
+
+<details class="directory"><summary>第二十三章 李群和李代数</summary>
+<a class="toc" href="algebra-chapter-23.html">本章首页</a>
+<a class="toc"  href="algebra-23-1.html"><span>23.1</span>李群</a>
+
+<a class="toc"  href="algebra-23-2.html"><span>23.2</span>李代数</a>
+
+<a class="toc"  href="algebra-23-3.html"><span>23.3</span>李群的李代数</a>
+
+<a class="toc"  href="algebra-23-4.html"><span>23.4</span>包络代数</a>
+
+<a class="toc"  href="algebra-23-5.html"><span>23.5</span>子群，子代数</a>
+</details>
+
+
+
+<a class="toc"  href="algebra-bib-6.html">李群与李代数 参考文献</a>
+
+
+
+
+<h2 class="part-title"><a href="algebra-part-7.html">第七部分 交换代数</a></h2>
+
+<details class="directory"><summary>第二十四章 交换环</summary>
+<a class="toc" href="algebra-chapter-24.html">本章首页</a>
+<a class="toc"  href="algebra-24-1.html"><span>24.1</span>交换环</a>
+
+<a class="toc"  href="algebra-24-2.html"><span>24.2</span>理想及其运算</a>
+
+<a class="toc"  href="algebra-24-3.html"><span>24.3</span>素理想与极大理想</a>
+
+<a class="toc"  href="algebra-24-4.html"><span>24.4</span>根理想</a>
+
+<a class="toc"  href="algebra-24-5.html"><span>24.5</span>理想的扩张与收缩</a>
+
+<a class="toc"  href="algebra-24-6.html"><span>24.6</span>多项式环与形式幂级数环</a>
+
+<a class="toc"  href="algebra-24-7.html"><span>24.7</span>Zariski 拓扑</a>
+
+<a class="toc"  href="algebra-24-8.html"><span>24.8</span>幂等元与连通性</a>
+
+<a class="toc"  href="algebra-24-9.html"><span>24.9</span>仿射代数集与坐标环</a>
+</details>
+
+
+<details class="directory"><summary>第二十五章 交换环上的模</summary>
+<a class="toc" href="algebra-chapter-25.html">本章首页</a>
+<a class="toc"  href="algebra-25-1.html"><span>25.1</span>有限生成模</a>
+
+<a class="toc"  href="algebra-25-2.html"><span>25.2</span>正合列</a>
+
+<a class="toc"  href="algebra-25-3.html"><span>25.3</span>标量限制与扩张</a>
+
+<a class="toc"  href="algebra-25-4.html"><span>25.4</span>平坦模</a>
+
+<a class="toc"  href="algebra-25-5.html"><span>25.5</span>有向直极限</a>
+</details>
+
+
+<details class="directory"><summary>第二十六章 局部化</summary>
+<a class="toc" href="algebra-chapter-26.html">本章首页</a>
+<a class="toc"  href="algebra-26-1.html"><span>26.1</span>局部化</a>
+
+<a class="toc"  href="algebra-26-2.html"><span>26.2</span>局部环</a>
+
+<a class="toc"  href="algebra-26-3.html"><span>26.3</span>平坦与忠实平坦</a>
+
+<a class="toc"  href="algebra-26-4.html"><span>26.4</span>局部化与素谱</a>
+</details>
+
+
+<details class="directory"><summary>第二十七章 准素分解</summary>
+<a class="toc" href="algebra-chapter-27.html">本章首页</a>
+<a class="toc"  href="algebra-27-1.html"><span>27.1</span>准素理想</a>
+
+<a class="toc"  href="algebra-27-2.html"><span>27.2</span>准素分解的唯一性</a>
+
+<a class="toc"  href="algebra-27-3.html"><span>27.3</span>饱和与符号幂</a>
+</details>
+
+
+<details class="directory"><summary>第二十八章 链条件</summary>
+<a class="toc" href="algebra-chapter-28.html">本章首页</a>
+<a class="toc"  href="algebra-28-1.html"><span>28.1</span>链条件</a>
+
+<a class="toc"  href="algebra-28-2.html"><span>28.2</span>Noether 环与准素分解</a>
+
+<a class="toc"  href="algebra-28-3.html"><span>28.3</span>Artin 环</a>
+</details>
+
+
+<details class="directory"><summary>第二十九章 整性与 Dedekind 整环</summary>
+<a class="toc" href="algebra-chapter-29.html">本章首页</a>
+<a class="toc"  href="algebra-29-1.html"><span>29.1</span>整元素与整扩张</a>
+
+<a class="toc"  href="algebra-29-2.html"><span>29.2</span>整扩张与素谱</a>
+
+<a class="toc"  href="algebra-29-3.html"><span>29.3</span>整闭整环</a>
+
+<a class="toc"  href="algebra-29-4.html"><span>29.4</span>离散赋值环</a>
+
+<a class="toc"  href="algebra-29-5.html"><span>29.5</span>Dedekind 整环</a>
+</details>
+
+
+<details class="directory"><summary>第三十章 完备化与维数理论</summary>
+<a class="toc" href="algebra-chapter-30.html">本章首页</a>
+<a class="toc"  href="algebra-30-1.html"><span>30.1</span>滤过与完备化</a>
+
+<a class="toc"  href="algebra-30-2.html"><span>30.2</span>Artin–Rees 引理</a>
+
+<a class="toc"  href="algebra-30-3.html"><span>30.3</span>Krull 交定理与伴随分次环</a>
+
+<a class="toc"  href="algebra-30-4.html"><span>30.4</span>Krull 维数</a>
+
+<a class="toc"  href="algebra-30-5.html"><span>30.5</span>主理想定理</a>
+
+<a class="toc"  href="algebra-30-6.html"><span>30.6</span>正则局部环</a>
+
+<a class="toc"  href="algebra-30-7.html"><span>30.7</span>Hilbert 零点定理</a>
+</details>
+
+
+
+<a class="toc"  href="algebra-bib-7.html">交换代数 参考文献</a>
+
+
+
+
+<h2 class="part-title"><a href="algebra-part-8.html">第八部分 代数数论</a></h2>
+
+<details class="directory"><summary>第三十一章 数域与整数环</summary>
+<a class="toc" href="algebra-chapter-31.html">本章首页</a>
+<a class="toc"  href="algebra-31-1.html"><span>31.1</span>代数整数</a>
+
+<a class="toc"  href="algebra-31-2.html"><span>31.2</span>整基与判别式</a>
+
+<a class="toc"  href="algebra-31-3.html"><span>31.3</span>判别式的计算</a>
+
+<a class="toc"  href="algebra-31-4.html"><span>31.4</span>二次域的整数环</a>
+
+<a class="toc"  href="algebra-31-5.html"><span>31.5</span>整数环的计算与复合域</a>
+</details>
+
+
+<details class="directory"><summary>第三十二章 分歧理论</summary>
+<a class="toc" href="algebra-chapter-32.html">本章首页</a>
+<a class="toc"  href="algebra-32-1.html"><span>32.1</span>整数环的理想</a>
+
+<a class="toc"  href="algebra-32-2.html"><span>32.2</span>扩张中的分解</a>
+
+<a class="toc"  href="algebra-32-3.html"><span>32.3</span>多项式分解</a>
+
+<a class="toc"  href="algebra-32-4.html"><span>32.4</span>分歧</a>
+
+<a class="toc"  href="algebra-32-5.html"><span>32.5</span>分解群与惯性群</a>
+
+<a class="toc"  href="algebra-32-6.html"><span>32.6</span>分歧群</a>
+
+<a class="toc"  href="algebra-32-7.html"><span>32.7</span>分圆域</a>
+
+<a class="toc"  href="algebra-32-8.html"><span>32.8</span>Gauss 和与二次互反律</a>
+</details>
+
+
+<details class="directory"><summary>第三十三章 理想类群</summary>
+<a class="toc" href="algebra-chapter-33.html">本章首页</a>
+<a class="toc"  href="algebra-33-1.html"><span>33.1</span>理想类群</a>
+
+<a class="toc"  href="algebra-33-2.html"><span>33.2</span>格</a>
+
+<a class="toc"  href="algebra-33-3.html"><span>33.3</span>Minkowski 界</a>
+
+<a class="toc"  href="algebra-33-4.html"><span>33.4</span>类群的计算</a>
+
+<a class="toc"  href="algebra-33-5.html"><span>33.5</span>二元二次型与窄类群</a>
+
+<a class="toc"  href="algebra-33-6.html"><span>33.6</span>Hermite 有限性</a>
+
+<a class="toc"  href="algebra-33-7.html"><span>33.7</span>Abel 数域</a>
+</details>
+
+
+<details class="directory"><summary>第三十四章 单位群</summary>
+<a class="toc" href="algebra-chapter-34.html">本章首页</a>
+<a class="toc"  href="algebra-34-1.html"><span>34.1</span>Dirichlet 单位定理</a>
+
+<a class="toc"  href="algebra-34-2.html"><span>34.2</span>实二次域、Pell 方程与连分数</a>
+
+<a class="toc"  href="algebra-34-3.html"><span>34.3</span>三次域的基本单位</a>
+
+<a class="toc"  href="algebra-34-4.html"><span>34.4</span>CM 域</a>
+
+<a class="toc"  href="algebra-34-5.html"><span>34.5</span>调节子</a>
+
+<a class="toc"  href="algebra-34-6.html"><span>34.6</span>S-整数与 S-单位</a>
+
+<a class="toc"  href="algebra-34-7.html"><span>34.7</span>Fermat 方程的第一情形</a>
+</details>
+
+
+<details class="directory"><summary>第三十五章 赋值与完备化</summary>
+<a class="toc" href="algebra-chapter-35.html">本章首页</a>
+<a class="toc"  href="algebra-35-1.html"><span>35.1</span>p 进数</a>
+
+<a class="toc"  href="algebra-35-2.html"><span>35.2</span>绝对值</a>
+
+<a class="toc"  href="algebra-35-3.html"><span>35.3</span>赋值环</a>
+
+<a class="toc"  href="algebra-35-4.html"><span>35.4</span>完备化与素元展开</a>
+
+<a class="toc"  href="algebra-35-5.html"><span>35.5</span>Archimedes 完备域</a>
+
+<a class="toc"  href="algebra-35-6.html"><span>35.6</span>分歧指数与剩余次数</a>
+</details>
+
+
+<details class="directory"><summary>第三十六章 局部域</summary>
+<a class="toc" href="algebra-chapter-36.html">本章首页</a>
+<a class="toc"  href="algebra-36-1.html"><span>36.1</span>解的提升</a>
+
+<a class="toc"  href="algebra-36-2.html"><span>36.2</span>有限扩张上的赋值</a>
+
+<a class="toc"  href="algebra-36-3.html"><span>36.3</span>Newton 多边形</a>
+
+<a class="toc"  href="algebra-36-4.html"><span>36.4</span>Hensel 域与局部域</a>
+
+<a class="toc"  href="algebra-36-5.html"><span>36.5</span>单位滤过</a>
+
+<a class="toc"  href="algebra-36-6.html"><span>36.6</span>对数与指数</a>
+
+<a class="toc"  href="algebra-36-7.html"><span>36.7</span>乘法群、幂次与平方类</a>
+
+<a class="toc"  href="algebra-36-8.html"><span>36.8</span>Mahler 展开</a>
+</details>
+
+
+<details class="directory"><summary>第三十七章 局部扩张与分歧</summary>
+<a class="toc" href="algebra-chapter-37.html">本章首页</a>
+<a class="toc"  href="algebra-37-1.html"><span>37.1</span>分歧扩张</a>
+
+<a class="toc"  href="algebra-37-2.html"><span>37.2</span>局部分圆扩张</a>
+
+<a class="toc"  href="algebra-37-3.html"><span>37.3</span>全局扩张的局部化</a>
+
+<a class="toc"  href="algebra-37-4.html"><span>37.4</span>分歧群</a>
+
+<a class="toc"  href="algebra-37-5.html"><span>37.5</span>共轭差积</a>
+
+<a class="toc"  href="algebra-37-6.html"><span>37.6</span>二次扩张及单位的范数</a>
+
+<a class="toc"  href="algebra-37-7.html"><span>37.7</span>扩张的有限性</a>
+
+<a class="toc"  href="algebra-37-8.html"><span>37.8</span>分圆单位的局部对数</a>
+
+<a class="toc"  href="algebra-37-9.html"><span>37.9</span>Fermat 方程的第二情形</a>
+</details>
+
+
+<details class="directory"><summary>第三十八章 二次型</summary>
+<a class="toc" href="algebra-chapter-38.html">本章首页</a>
+<a class="toc"  href="algebra-38-1.html"><span>38.1</span>二次型与二次范数</a>
+
+<a class="toc"  href="algebra-38-2.html"><span>38.2</span>反射</a>
+
+<a class="toc"  href="algebra-38-3.html"><span>38.3</span>有限域上的二次型</a>
+
+<a class="toc"  href="algebra-38-4.html"><span>38.4</span>Hilbert 符号</a>
+
+<a class="toc"  href="algebra-38-5.html"><span>38.5</span>二次扩张的范数群</a>
+
+<a class="toc"  href="algebra-38-6.html"><span>38.6</span>二次型的不变量</a>
+
+<a class="toc"  href="algebra-38-7.html"><span>38.7</span>局部表示</a>
+
+<a class="toc"  href="algebra-38-8.html"><span>38.8</span>Hilbert 乘积公式</a>
+
+<a class="toc"  href="algebra-38-9.html"><span>38.9</span>Hasse–Minkowski 定理</a>
+
+<a class="toc"  href="algebra-38-10.html"><span>38.10</span>有理二次型的分类</a>
+
+<a class="toc"  href="algebra-38-11.html"><span>38.11</span>范数方程</a>
+
+<a class="toc"  href="algebra-38-12.html"><span>38.12</span>有限处检验</a>
+</details>
+
+
+
+<a class="toc"  href="algebra-bib-8.html">代数数论 参考文献</a>
+
+
+
+
+<h2 class="part-title"><a href="algebra-part-9.html">第九部分 同调代数初步</a></h2>
+
+<details class="directory"><summary>第三十九章 链复形</summary>
+<a class="toc" href="algebra-chapter-39.html">本章首页</a>
+<a class="toc"  href="algebra-39-1.html"><span>39.1</span>复形</a>
+
+<a class="toc"  href="algebra-39-2.html"><span>39.2</span>扩张与Ext函子</a>
+
+<a class="toc"  href="algebra-39-3.html"><span>39.3</span>张量积与Tor函子</a>
+</details>
+
+
+
+
+<h2 class="part-title"><a href="algebra-part-10.html">第十部分 代数几何初步</a></h2>
+
+<details class="directory"><summary>第四十章 代数簇</summary>
+<a class="toc" href="algebra-chapter-40.html">本章首页</a>
+<a class="toc"  href="algebra-40-1.html"><span>40.1</span>仿射代数集</a>
+
+<a class="toc"  href="algebra-40-2.html"><span>40.2</span>Zariski 拓扑</a>
+
+<a class="toc"  href="algebra-40-3.html"><span>40.3</span>维数</a>
+
+<a class="toc"  href="algebra-40-4.html"><span>40.4</span>正则函数</a>
+
+<a class="toc"  href="algebra-40-5.html"><span>40.5</span>层</a>
+</details>
+
+
+</section>
+
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.1 Preview<a href="#">返回顶部 ↑</a></footer>
+</body></html>

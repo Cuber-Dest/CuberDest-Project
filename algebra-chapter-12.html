@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第十二章 相似标准形 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="read">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="index.html#books">目录</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+
+
+<div class="layout"><aside><a href="algebra.html">代数与数论</a>
+<div class="ch"><a href="algebra-chapter-12.html">第十二章 相似标准形</a></div>
+
+<a class="toc"  href="algebra-12-1.html"><span>12.1</span>特征值与对角化</a>
+
+<a class="toc"  href="algebra-12-2.html"><span>12.2</span>零化多项式</a>
+
+<a class="toc"  href="algebra-12-3.html"><span>12.3</span>循环子空间与相伴矩阵</a>
+
+<a class="toc"  href="algebra-12-4.html"><span>12.4</span>Smith 标准形</a>
+
+<a class="toc"  href="algebra-12-5.html"><span>12.5</span>有理标准形</a>
+
+<a class="toc"  href="algebra-12-6.html"><span>12.6</span>主分解与根子空间</a>
+
+<a class="toc"  href="algebra-12-7.html"><span>12.7</span>Jordan 标准形</a>
+
+<a class="toc"  href="algebra-12-8.html"><span>12.8</span>矩阵函数</a>
+
+<a class="toc"  href="algebra-12-9.html"><span>12.9</span>习题</a>
+</aside>
+<div class="reader">
+<div class="crumb"><a href="algebra.html">代数与数论</a>
+ / <a href="algebra-part-3.html">线性代数</a>
+
+ / 十二</div>
+
+<div class="prose"><h1 id="algebra-chapter-12-heading-1">相似标准形</h1><p id="algebra-chapter-12-paragraph-2">上一章已将算子的换基写成相似变换. 现在固定域 <span class="inline" id="algebra-chapter-12-formula-1"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">F</mi></mrow><annotation encoding="application/x-tex">\FF</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6889em;"></span><span class="mord mathbb">F</span></span></span></span></span> 上的 <span class="inline" id="algebra-chapter-12-formula-2"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></span> 维线性空间 <span class="inline" id="algebra-chapter-12-formula-3"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi></mrow><annotation encoding="application/x-tex">V</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span></span></span></span></span> 与算子 <span class="inline" id="algebra-chapter-12-formula-4"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>∈</mo><msub><mrow><mi mathvariant="normal">End</mi><mo>⁡</mo></mrow><mi mathvariant="double-struck">F</mi></msub><mo stretchy="false">(</mo><mi>V</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">T\in\End_{\FF}(V)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7224em;vertical-align:-0.0391em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mop"><span class="mord mathrm">End</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3322em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathbb mtight">F</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mclose">)</span></span></span></span></span>，进一步问：能否选一组基，让矩阵的形状由一组不变量确定？在每个相似类中选出这样的规范代表，便是相似标准形的问题.</p><p id="algebra-chapter-12-paragraph-3">我们先从最简单的对角化入手，再考察它未能处理的情形. 特征多项式记录了特征值，却还不足以决定相似类. 最小多项式、循环子空间与主分解将逐步补足确定相似类所需的信息. 本章所说的特征值及分解，始终相对于当前的域 <span class="inline" id="algebra-chapter-12-formula-5"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">F</mi></mrow><annotation encoding="application/x-tex">\FF</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6889em;"></span><span class="mord mathbb">F</span></span></span></span></span> 而言.</p></div>
+
+<div class="localtoc">
+<a class="toc"  href="algebra-12-1.html"><span>12.1</span>特征值与对角化</a>
+
+<a class="toc"  href="algebra-12-2.html"><span>12.2</span>零化多项式</a>
+
+<a class="toc"  href="algebra-12-3.html"><span>12.3</span>循环子空间与相伴矩阵</a>
+
+<a class="toc"  href="algebra-12-4.html"><span>12.4</span>Smith 标准形</a>
+
+<a class="toc"  href="algebra-12-5.html"><span>12.5</span>有理标准形</a>
+
+<a class="toc"  href="algebra-12-6.html"><span>12.6</span>主分解与根子空间</a>
+
+<a class="toc"  href="algebra-12-7.html"><span>12.7</span>Jordan 标准形</a>
+
+<a class="toc"  href="algebra-12-8.html"><span>12.8</span>矩阵函数</a>
+
+<a class="toc"  href="algebra-12-9.html"><span>12.9</span>习题</a>
+</div>
+
+<div class="pager"><a href="algebra-11-11.html">← 11.11 习题</a><a href="algebra-12-1.html">12.1 特征值与对角化 →</a></div>
+
+
+
+</div></div>
+
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.1 Preview<a href="#">返回顶部 ↑</a></footer>
+</body></html>

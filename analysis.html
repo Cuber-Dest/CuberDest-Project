@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分析与微分方程 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="book">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="index.html#books">目录</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+<section class="narrow"><h1>分析与微分方程</h1>
+
+
+<a class="toc"  href="analysis-preface.html">前言</a>
+
+
+<h2 class="part-title"><a href="analysis-part-1.html">第一部分 常微分方程</a></h2>
+
+<details class="directory"><summary>第一章 一阶方程的初等积分法</summary>
+<a class="toc" href="analysis-chapter-1.html">本章首页</a>
+<a class="toc"  href="analysis-1-1.html"><span>1.1</span>恰当方程</a>
+
+<a class="toc"  href="analysis-1-2.html"><span>1.2</span>变量分离方程</a>
+
+<a class="toc"  href="analysis-1-3.html"><span>1.3</span>一阶线性方程</a>
+
+<a class="toc"  href="analysis-1-4.html"><span>1.4</span>初等变换法</a>
+
+<a class="toc"  href="analysis-1-5.html"><span>1.5</span>积分因子法</a>
+
+<a class="toc"  href="analysis-1-6.html"><span>1.6</span>应用举例</a>
+
+<a class="toc"  href="analysis-1-7.html"><span>1.7</span>一阶隐式方程</a>
+
+<a class="toc"  href="analysis-1-8.html"><span>1.8</span>包络与奇解</a>
+</details>
+
+
+<details class="directory"><summary>第二章 初值问题</summary>
+<a class="toc" href="analysis-chapter-2.html">本章首页</a>
+<a class="toc"  href="analysis-2-1.html"><span>2.1</span>Picard 定理与逐次逼近</a>
+
+<a class="toc"  href="analysis-2-2.html"><span>2.2</span>Peano 存在定理与非唯一性</a>
+
+<a class="toc"  href="analysis-2-3.html"><span>2.3</span>解的延伸</a>
+
+<a class="toc"  href="analysis-2-4.html"><span>2.4</span>比较定理</a>
+
+<a class="toc"  href="analysis-2-5.html"><span>2.5</span>解对初值和参数的依赖</a>
+</details>
+
+
+<details class="directory"><summary>第三章 高阶线性方程</summary>
+<a class="toc" href="analysis-chapter-3.html">本章首页</a>
+<a class="toc"  href="analysis-3-1.html"><span>3.1</span>初值与解空间</a>
+
+<a class="toc"  href="analysis-3-2.html"><span>3.2</span>常系数方程</a>
+
+<a class="toc"  href="analysis-3-3.html"><span>3.3</span>质点振动</a>
+
+<a class="toc"  href="analysis-3-4.html"><span>3.4</span>降阶</a>
+
+<a class="toc"  href="analysis-3-5.html"><span>3.5</span>普通点的幂级数解</a>
+</details>
+
+
+<details class="directory"><summary>第四章 线性方程组</summary>
+<a class="toc" href="analysis-chapter-4.html">本章首页</a>
+<a class="toc"  href="analysis-4-1.html"><span>4.1</span>基解矩阵与常数变易法</a>
+
+<a class="toc"  href="analysis-4-2.html"><span>4.2</span>常系数系统与矩阵指数</a>
+</details>
+
+
+<details class="directory"><summary>第五章 稳定性与平面定性理论</summary>
+<a class="toc" href="analysis-chapter-5.html">本章首页</a>
+<a class="toc"  href="analysis-5-1.html"><span>5.1</span>平衡点与线性系统的稳定性</a>
+
+<a class="toc"  href="analysis-5-2.html"><span>5.2</span>Lyapunov 第二方法</a>
+
+<a class="toc"  href="analysis-5-3.html"><span>5.3</span>按线性近似判断稳定性</a>
+
+<a class="toc"  href="analysis-5-4.html"><span>5.4</span>平面相图与奇点</a>
+
+<a class="toc"  href="analysis-5-5.html"><span>5.5</span>周期轨与极限环</a>
+</details>
+
+
+<details class="directory"><summary>第六章 首次积分与特征线</summary>
+<a class="toc" href="analysis-chapter-6.html">本章首页</a>
+<a class="toc"  href="analysis-6-1.html"><span>6.1</span>方程组的首次积分</a>
+
+<a class="toc"  href="analysis-6-2.html"><span>6.2</span>线性方程沿特征线的解</a>
+
+<a class="toc"  href="analysis-6-3.html"><span>6.3</span>拟线性方程与 Cauchy 问题</a>
+</details>
+
+
+
+<a class="toc"  href="analysis-bib-1.html">常微分方程 参考文献</a>
+
+
+
+
+<h2 class="part-title"><a href="analysis-part-2.html">第二部分 实分析</a></h2>
+
+<details class="directory"><summary>第七章 点集与测度</summary>
+<a class="toc" href="analysis-chapter-7.html">本章首页</a>
+<a class="toc"  href="analysis-7-1.html"><span>7.1</span>集合列与点集</a>
+
+<a class="toc"  href="analysis-7-2.html"><span>7.2</span>矩体与开集</a>
+
+<a class="toc"  href="analysis-7-3.html"><span>7.3</span>Lebesgue 外测度</a>
+
+<a class="toc"  href="analysis-7-4.html"><span>7.4</span>Lebesgue 可测集</a>
+
+<a class="toc"  href="analysis-7-5.html"><span>7.5</span>Brunn–Minkowski 不等式</a>
+</details>
+
+
+<details class="directory"><summary>第八章 可测函数</summary>
+<a class="toc" href="analysis-chapter-8.html">本章首页</a>
+<a class="toc"  href="analysis-8-1.html"><span>8.1</span>定义与运算</a>
+
+<a class="toc"  href="analysis-8-2.html"><span>8.2</span>简单函数逼近</a>
+
+<a class="toc"  href="analysis-8-3.html"><span>8.3</span>Egorov 定理与 Luzin 定理</a>
+
+<a class="toc"  href="analysis-8-4.html"><span>8.4</span>依测度收敛</a>
+</details>
+
+
+<details class="directory"><summary>第九章 Lebesgue 积分</summary>
+<a class="toc" href="analysis-chapter-9.html">本章首页</a>
+<a class="toc"  href="analysis-9-1.html"><span>9.1</span>从简单函数到非负函数</a>
+
+<a class="toc"  href="analysis-9-2.html"><span>9.2</span>可积函数与控制收敛</a>
+
+<a class="toc"  href="analysis-9-3.html"><span>9.3</span>与 Riemann 积分的关系</a>
+
+<a class="toc"  href="analysis-9-4.html"><span>9.4</span>L1 逼近与平移</a>
+
+<a class="toc"  href="analysis-9-5.html"><span>9.5</span>截面与累次积分</a>
+
+<a class="toc"  href="analysis-9-6.html"><span>9.6</span>乘积集、纵标集与卷积</a>
+</details>
+
+
+<details class="directory"><summary>第十章 微分与积分</summary>
+<a class="toc" href="analysis-chapter-10.html">本章首页</a>
+<a class="toc"  href="analysis-10-1.html"><span>10.1</span>Vitali 覆盖与单调函数</a>
+
+<a class="toc"  href="analysis-10-2.html"><span>10.2</span>有界变差与 Jordan 分解</a>
+
+<a class="toc"  href="analysis-10-3.html"><span>10.3</span>不定积分与 Lebesgue 微分定理</a>
+
+<a class="toc"  href="analysis-10-4.html"><span>10.4</span>绝对连续与微积分基本定理</a>
+
+<a class="toc"  href="analysis-10-5.html"><span>10.5</span>积分换元</a>
+
+<a class="toc"  href="analysis-10-6.html"><span>10.6</span>密度点与近似连续</a>
+</details>
+
+
+<details class="directory"><summary>第十一章 Lᵖ 空间</summary>
+<a class="toc" href="analysis-chapter-11.html">本章首页</a>
+<a class="toc"  href="analysis-11-1.html"><span>11.1</span>范数与基本不等式</a>
+
+<a class="toc"  href="analysis-11-2.html"><span>11.2</span>收敛与完备性</a>
+
+<a class="toc"  href="analysis-11-3.html"><span>11.3</span>稠密性与平移</a>
+
+<a class="toc"  href="analysis-11-4.html"><span>11.4</span>平方可积函数的正交展开</a>
+
+<a class="toc"  href="analysis-11-5.html"><span>11.5</span>正交化与完备正交系的例子</a>
+</details>
+
+
+
+<a class="toc"  href="analysis-bib-2.html">实分析 参考文献</a>
+
+
+
+
+<h2 class="part-title"><a href="analysis-part-3.html">第三部分 复分析</a></h2>
+
+<details class="directory"><summary>第十二章 复数、微分与积分</summary>
+<a class="toc" href="analysis-chapter-12.html">本章首页</a>
+<a class="toc"  href="analysis-12-1.html"><span>12.1</span>复数与扩充复平面</a>
+
+<a class="toc"  href="analysis-12-2.html"><span>12.2</span>复微分</a>
+
+<a class="toc"  href="analysis-12-3.html"><span>12.3</span>多项式与有理函数</a>
+
+<a class="toc"  href="analysis-12-4.html"><span>12.4</span>曲线与复积分</a>
+
+<a class="toc"  href="analysis-12-5.html"><span>12.5</span>函数项级数与幂级数</a>
+
+<a class="toc"  href="analysis-12-6.html"><span>12.6</span>指数、对数与三角函数</a>
+</details>
+
+
+<details class="directory"><summary>第十三章 Cauchy 积分定理与积分公式</summary>
+<a class="toc" href="analysis-chapter-13.html">本章首页</a>
+<a class="toc"  href="analysis-13-1.html"><span>13.1</span>Cauchy–Green 公式与非齐次 Cauchy–Riemann 方程</a>
+
+<a class="toc"  href="analysis-13-2.html"><span>13.2</span>Cauchy–Goursat 定理与同伦</a>
+
+<a class="toc"  href="analysis-13-3.html"><span>13.3</span>绕数、积分公式与 Taylor 展开</a>
+
+<a class="toc"  href="analysis-13-4.html"><span>13.4</span>零点、辐角原理与反函数</a>
+
+<a class="toc"  href="analysis-13-5.html"><span>13.5</span>最大模原理与 Schwarz 引理</a>
+
+<a class="toc"  href="analysis-13-6.html"><span>13.6</span>调和函数与圆盘上的 Dirichlet 问题</a>
+</details>
+
+
+<details class="directory"><summary>第十四章 Weierstrass 级数理论</summary>
+<a class="toc" href="analysis-chapter-14.html">本章首页</a>
+<a class="toc"  href="analysis-14-1.html"><span>14.1</span>Laurent 级数</a>
+
+<a class="toc"  href="analysis-14-2.html"><span>14.2</span>孤立奇点</a>
+
+<a class="toc"  href="analysis-14-3.html"><span>14.3</span>整函数与亚纯函数</a>
+
+<a class="toc"  href="analysis-14-4.html"><span>14.4</span>Weierstrass 因子分解与 Mittag–Leffler 定理</a>
+
+<a class="toc"  href="analysis-14-5.html"><span>14.5</span>留数定理</a>
+
+<a class="toc"  href="analysis-14-6.html"><span>14.6</span>解析开拓</a>
+</details>
+
+
+<details class="directory"><summary>第十五章 Riemann 映射定理</summary>
+<a class="toc" href="analysis-chapter-15.html">本章首页</a>
+<a class="toc"  href="analysis-15-1.html"><span>15.1</span>单叶函数与共形映射</a>
+
+<a class="toc"  href="analysis-15-2.html"><span>15.2</span>正规族</a>
+
+<a class="toc"  href="analysis-15-3.html"><span>15.3</span>Riemann 映射定理</a>
+
+<a class="toc"  href="analysis-15-4.html"><span>15.4</span>边界对应</a>
+
+<a class="toc"  href="analysis-15-5.html"><span>15.5</span>多边形的共形映射</a>
+</details>
+
+
+
+<a class="toc"  href="analysis-bib-3.html">复分析 参考文献</a>
+
+
+
+
+<h2 class="part-title"><a href="analysis-part-4.html">第四部分 泛函分析</a></h2>
+
+<details class="directory"><summary>第十六章 度量空间</summary>
+<a class="toc" href="analysis-chapter-16.html">本章首页</a>
+<a class="toc"  href="analysis-16-1.html"><span>16.1</span>度量、收敛与完备性</a>
+
+<a class="toc"  href="analysis-16-2.html"><span>16.2</span>压缩映射原理</a>
+
+<a class="toc"  href="analysis-16-3.html"><span>16.3</span>完备化</a>
+
+<a class="toc"  href="analysis-16-4.html"><span>16.4</span>列紧性、完全有界性与紧性</a>
+</details>
+
+
+<details class="directory"><summary>第十七章 赋范空间与内积空间</summary>
+<a class="toc" href="analysis-chapter-17.html">本章首页</a>
+<a class="toc"  href="analysis-17-1.html"><span>17.1</span>赋范空间与Banach空间</a>
+
+<a class="toc"  href="analysis-17-2.html"><span>17.2</span>有限维赋范空间与Riesz引理</a>
+
+<a class="toc"  href="analysis-17-3.html"><span>17.3</span>最佳逼近与严格凸性</a>
+
+<a class="toc"  href="analysis-17-4.html"><span>17.4</span>商空间与商范数</a>
+
+<a class="toc"  href="analysis-17-5.html"><span>17.5</span>凸集与不动点</a>
+
+<a class="toc"  href="analysis-17-6.html"><span>17.6</span>内积空间与 Hilbert 空间</a>
+
+<a class="toc"  href="analysis-17-7.html"><span>17.7</span>投影定理与正交分解</a>
+
+<a class="toc"  href="analysis-17-8.html"><span>17.8</span>正交系、Hilbert基与Fourier展开</a>
+</details>
+
+
+<details class="directory"><summary>第十八章 线性算子与线性泛函</summary>
+<a class="toc" href="analysis-chapter-18.html">本章首页</a>
+<a class="toc"  href="analysis-18-1.html"><span>18.1</span>有界线性算子</a>
+
+<a class="toc"  href="analysis-18-2.html"><span>18.2</span>Riesz 表示定理及其应用</a>
+
+<a class="toc"  href="analysis-18-3.html"><span>18.3</span>Baire 纲与 Banach 空间基本定理</a>
+
+<a class="toc"  href="analysis-18-4.html"><span>18.4</span>Hahn–Banach定理与分离定理</a>
+
+<a class="toc"  href="analysis-18-5.html"><span>18.5</span>共轭空间、共轭算子与弱收敛</a>
+
+<a class="toc"  href="analysis-18-6.html"><span>18.6</span>有界线性算子的谱</a>
+</details>
+
+
+<details class="directory"><summary>第十九章 紧算子及其谱理论</summary>
+<a class="toc" href="analysis-chapter-19.html">本章首页</a>
+<a class="toc"  href="analysis-19-1.html"><span>19.1</span>紧算子的定义与基本性质</a>
+
+<a class="toc"  href="analysis-19-2.html"><span>19.2</span>Riesz–Fredholm理论</a>
+
+<a class="toc"  href="analysis-19-3.html"><span>19.3</span>Riesz–Schauder谱理论</a>
+</details>
+
+
+</section>
+
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.1 Preview<a href="#">返回顶部 ↑</a></footer>
+</body></html>
