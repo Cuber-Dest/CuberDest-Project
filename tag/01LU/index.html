@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>推论 30.7.6 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="../../katex.min.css"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="entry">
+<header class="bar"><div class="wrap">
+<a class="brand" href="../../index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="../../index.html#books">目录</a>
+<a  href="../../concepts.html">概念与关系</a>
+<a  href="../../examples.html">例与反例</a>
+<a  href="../../exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+
+
+<div class="layout"><aside><a href="../../algebra.html">代数与数论</a>
+<div class="ch"><a href="../../algebra-chapter-30.html">第三十章 完备化与维数理论</a></div>
+
+<a class="toc"  href="../../algebra-30-1.html"><span>30.1</span>滤过与完备化</a>
+
+<a class="toc"  href="../../algebra-30-2.html"><span>30.2</span>Artin–Rees 引理</a>
+
+<a class="toc"  href="../../algebra-30-3.html"><span>30.3</span>Krull 交定理与伴随分次环</a>
+
+<a class="toc"  href="../../algebra-30-4.html"><span>30.4</span>Krull 维数</a>
+
+<a class="toc"  href="../../algebra-30-5.html"><span>30.5</span>主理想定理</a>
+
+<a class="toc"  href="../../algebra-30-6.html"><span>30.6</span>正则局部环</a>
+
+<a class="toc" aria-current="page" href="../../algebra-30-7.html"><span>30.7</span>Hilbert 零点定理</a>
+</aside>
+<div class="reader">
+<div class="crumb"><a href="../../algebra.html">代数与数论</a>
+ / <a href="../../algebra-part-7.html">交换代数</a>
+ / <a href="../../algebra-chapter-30.html">完备化与维数理论</a>
+ / § 30.7</div>
+<div class="note"><a href="../../algebra-30-7.html#algebra-30-7-corollary-2">← 返回原文 · Hilbert 零点定理</a>　<button type="button" data-copy="01LU">复制 01LU 链接</button></div>
+<div class="prose"><article class="statement Corollary" id="algebra-30-7-corollary-2"><header><a href="../../tag/01LU/">推论 30.7.6</a>  <small class="tag-code">01LU</small></header><p id="algebra-30-7-paragraph-36">
+    有限型 <span class="inline" id="algebra-30-7-formula-124"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span></span></span></span></span>-代数 <span class="inline" id="algebra-30-7-formula-125"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span></span></span></span></span> 为 Artin 环，当且仅当 <span class="inline" id="algebra-30-7-formula-126"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi>dim</mi><mo>⁡</mo></mrow><mi>k</mi></msub><mi>B</mi><mo>&lt;</mo><mi mathvariant="normal">∞</mi></mrow><annotation encoding="application/x-tex">\dim_k B&lt;\infty</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mop"><span class="mop">dim</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.03148em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord">∞</span></span></span></span></span>.
+</p></article><span id="P01"></span><details id="algebra-30-7-proof-5" open><summary>证明</summary><div><p id="algebra-30-7-paragraph-37">
+    若 <span class="inline" id="algebra-30-7-formula-127"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span></span></span></span></span> 是 Artin 环，就把它看成自身上的有限长度模. 各合成因子均形如 <span class="inline" id="algebra-30-7-formula-128"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi mathvariant="normal">/</mi><mi mathvariant="fraktur">m</mi></mrow><annotation encoding="application/x-tex">B/\mfm</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mord">/</span><span class="mord mathfrak">m</span></span></span></span></span>，Zariski 引理说明它们都是有限维 <span class="inline" id="algebra-30-7-formula-129"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span></span></span></span></span>-向量空间，相继扩张后 <span class="inline" id="algebra-30-7-formula-130"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span></span></span></span></span> 也有限维. 反过来，<span class="inline" id="algebra-30-7-formula-131"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span></span></span></span></span> 的理想降链也是有限维 <span class="inline" id="algebra-30-7-formula-132"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span></span></span></span></span>-向量空间的子空间降链，因而必定稳定.
+</p><span class="qed">□</span></div></details></div>
+
+
+
+</div></div>
+
+</main>
+<footer class="wrap"><a href="../../about.html" style="float:none">关于 CuberDest Project</a>　v0.2 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>

@@ -1,3 +1,15 @@
+const root=new URL('.',document.currentScript.src)
+const local=url=>new URL(url,root).href
+const copy=document.querySelector('[data-copy]')
+if(copy)copy.onclick=async()=>{
+ const url='https://cuber-dest.github.io/CuberDest-Project/tag/'+copy.dataset.copy+'/'
+ try{
+  await navigator.clipboard.writeText(url)
+  const label=copy.textContent
+  copy.textContent='已复制'
+  setTimeout(()=>copy.textContent=label,1400)
+ }catch{prompt('复制 Preview 链接',url)}
+}
 const themeButton=document.querySelector('.theme')
 const systemTheme=matchMedia('(prefers-color-scheme: dark)')
 function setTheme(value){
@@ -32,7 +44,7 @@ function loadIndex(){
  if(loading)return loading
  loading=new Promise((ok,fail)=>{
   const script=document.createElement('script')
-  script.src='search.js';script.onerror=fail
+  script.src=local('search.js');script.onerror=fail
   script.onload=()=>{
    pool=window.library.map(row=>[...row,norm(row.slice(2).join(' ')),norm(row[4]),norm(row[7])])
    branches();choices(kind,pool.map(x=>x[3]));ok()
@@ -47,16 +59,20 @@ function search(){
  results.replaceChildren();results.scrollTop=0
  if(!q&&!filters.some(Boolean)){results.textContent='试试 Vitali、完备性、7.4.10 或 ra-vitali';return}
  const hits=pool.filter(x=>filters.every((v,i)=>!v||x[i+1]===v)&&x[9].includes(q))
- const score=x=>q&&x[11].includes(q)?4:x[10]===q?3:x[10].includes(q)?2:norm(x[5]).includes(q)?1:0
+ const exact=x=>/^[a-z0-9]{4}$/.test(q)&&/^m-[a-f0-9]{32} [A-Z0-9]{4}( |$)/.test(x[7])&&x[7].split(' ')[1].toLowerCase()===q
+ const score=x=>exact(x)?5:q&&x[11].includes(q)?4:x[10]===q?3:x[10].includes(q)?2:norm(x[5]).includes(q)?1:0
  if(q)hits.sort((a,b)=>score(b)-score(a))
  const note=document.createElement('p');note.textContent=hits.length+' 条结果';results.append(note)
  let cursor=0
  function more(){
   const page=hits.slice(cursor,cursor+40);cursor+=page.length
-  for(const [url,vid,area,type,title,text,sec] of page){
+  for(const row of page){
+   const [url,vid,area,type,title,text,sec]=row
    const a=document.createElement('a'),p=document.createElement('p')
    const start=Math.max(0,norm(text).indexOf(q)-32)
-   a.href=url;a.textContent=title+'　·　'+area+(sec&&sec!==title?' / '+sec:'')
+   const path=exact(row)?'tag/'+q.toUpperCase()+'/':url
+   a.setAttribute('href',location.pathname.includes('/tag/')?local(path):path)
+   a.textContent=(exact(row)?q.toUpperCase()+' · ':'')+title+'　·　'+area+(sec&&sec!==title?' / '+sec:'')
    p.textContent=(start?'…':'')+text.slice(start,start+104)+(text.length>start+104?'…':'')
    a.append(p);a.onclick=()=>{dialog.close();setTimeout(reveal,0)};results.append(a)
   }

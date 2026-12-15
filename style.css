@@ -237,3 +237,4 @@ tr:first-child td{border-top:1px solid}
  .exercise>a{font-size:14px}
  .reader .prose h1{font-size:26px}
 }
+ .statement .tag-code{font:normal .7em monospace;color:inherit;opacity:.65;white-space:nowrap} [data-copy]{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}

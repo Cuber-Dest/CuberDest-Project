@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>注 16.3.5 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="../../katex.min.css"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="entry">
+<header class="bar"><div class="wrap">
+<a class="brand" href="../../index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="../../index.html#books">目录</a>
+<a  href="../../concepts.html">概念与关系</a>
+<a  href="../../examples.html">例与反例</a>
+<a  href="../../exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+
+
+<div class="layout"><aside><a href="../../analysis.html">分析与微分方程</a>
+<div class="ch"><a href="../../analysis-chapter-16.html">第十六章 度量空间</a></div>
+
+<a class="toc"  href="../../analysis-16-1.html"><span>16.1</span>度量、收敛与完备性</a>
+
+<a class="toc"  href="../../analysis-16-2.html"><span>16.2</span>压缩映射原理</a>
+
+<a class="toc" aria-current="page" href="../../analysis-16-3.html"><span>16.3</span>完备化</a>
+
+<a class="toc"  href="../../analysis-16-4.html"><span>16.4</span>列紧性、完全有界性与紧性</a>
+</aside>
+<div class="reader">
+<div class="crumb"><a href="../../analysis.html">分析与微分方程</a>
+ / <a href="../../analysis-part-4.html">泛函分析</a>
+ / <a href="../../analysis-chapter-16.html">度量空间</a>
+ / § 16.3</div>
+<div class="note"><a href="../../analysis-16-3.html#analysis-16-3-remark-1">← 返回原文 · 完备化</a>　<button type="button" data-copy="022P">复制 022P 链接</button></div>
+<div class="prose"><article class="statement Remark" id="analysis-16-3-remark-1"><header><a href="../../tag/022P/">注 16.3.5</a>  <small class="tag-code">022P</small></header><p id="analysis-16-3-paragraph-56">
+上述构造有两个层次. 首先把所有Cauchy 列放在一起，再把“应当具有同一极限”的序列视为同一个元素；这一步是代数学中熟悉的商构造. 随后才用距离极限把原有的度量传到商集上. 完备化的新点并不是凭空添加的，它们恰好代表原空间中尚无极限的Cauchy 列. 
+</p></article></div>
+
+
+
+</div></div>
+
+</main>
+<footer class="wrap"><a href="../../about.html" style="float:none">关于 CuberDest Project</a>　v0.2 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>

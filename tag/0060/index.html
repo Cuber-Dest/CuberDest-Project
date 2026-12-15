@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>引理 9.9.5 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="../../katex.min.css"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="entry">
+<header class="bar"><div class="wrap">
+<a class="brand" href="../../index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="../../index.html#books">目录</a>
+<a  href="../../concepts.html">概念与关系</a>
+<a  href="../../examples.html">例与反例</a>
+<a  href="../../exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+
+
+<div class="layout"><aside><a href="../../algebra.html">代数与数论</a>
+<div class="ch"><a href="../../algebra-chapter-9.html">第九章 矩阵论</a></div>
+
+<a class="toc"  href="../../algebra-9-1.html"><span>9.1</span>线性方程组</a>
+
+<a class="toc"  href="../../algebra-9-2.html"><span>9.2</span>Gauss 消元</a>
+
+<a class="toc"  href="../../algebra-9-3.html"><span>9.3</span>方程组解集的结构</a>
+
+<a class="toc"  href="../../algebra-9-4.html"><span>9.4</span>秩</a>
+
+<a class="toc"  href="../../algebra-9-5.html"><span>9.5</span>矩阵代数</a>
+
+<a class="toc"  href="../../algebra-9-6.html"><span>9.6</span>初等矩阵、逆矩阵与分解</a>
+
+<a class="toc"  href="../../algebra-9-7.html"><span>9.7</span>秩标准形</a>
+
+<a class="toc"  href="../../algebra-9-8.html"><span>9.8</span>行列式</a>
+
+<a class="toc" aria-current="page" href="../../algebra-9-9.html"><span>9.9</span>Laplace 展开</a>
+
+<a class="toc"  href="../../algebra-9-10.html"><span>9.10</span>行列式的应用</a>
+
+<a class="toc"  href="../../algebra-9-11.html"><span>9.11</span>习题</a>
+</aside>
+<div class="reader">
+<div class="crumb"><a href="../../algebra.html">代数与数论</a>
+ / <a href="../../algebra-part-3.html">线性代数</a>
+ / <a href="../../algebra-chapter-9.html">矩阵论</a>
+ / § 9.9</div>
+<div class="note"><a href="../../algebra-9-9.html#algebra-9-9-lemma-1">← 返回原文 · Laplace 展开</a>　<button type="button" data-copy="0060">复制 0060 链接</button></div>
+<div class="prose"><article class="statement Lemma" id="algebra-9-9-lemma-1"><header><a href="../../tag/0060/">引理 9.9.5</a>  <small class="tag-code">0060</small></header><p id="algebra-9-9-paragraph-27">
+对固定的 <span class="inline" id="algebra-9-9-formula-53"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span></span></span></span></span>，“所有 <span class="inline" id="algebra-9-9-formula-54"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span></span></span></span></span> 阶子式都为零”这一性质在初等行变换和初等列变换下保持不变. 
+</p></article><details class="backlinks"><summary>被引用 1 次</summary><a href="../../algebra-9-9.html#algebra-9-9-reference-1">9.9 Laplace 展开</a></details><span id="P01"></span><details id="algebra-9-9-proof-4" open><summary>证明</summary><div><p id="algebra-9-9-paragraph-28">
+只须检查一次初等变换. 交换或缩放一行时，各个新子式只是旧子式变号、乘以标量，或保持原样.</p><p id="algebra-9-9-paragraph-29">若把一行加上另一行的 <span class="inline" id="algebra-9-9-formula-55"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi></mrow><annotation encoding="application/x-tex">c</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">c</span></span></span></span></span> 倍，对涉及该行的新子式按线性性展开. 原来的一项仍是旧子式. 新增项若同时含有另一行，就因重复行而为零，否则也是一个旧子式乘以 <span class="inline" id="algebra-9-9-formula-56"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi></mrow><annotation encoding="application/x-tex">c</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">c</span></span></span></span></span>，至多还因行次序不同而变号. 所以旧子式全为零时，新子式也全为零. 再对逆变换使用这一结论，就得到双向的不变性. 对转置矩阵作相同处理即可覆盖列变换.
+</p><span class="qed">□</span></div></details></div>
+
+
+
+</div></div>
+
+</main>
+<footer class="wrap"><a href="../../about.html" style="float:none">关于 CuberDest Project</a>　v0.2 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>

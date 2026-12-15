@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>习题 A15 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="../../katex.min.css"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="entry">
+<header class="bar"><div class="wrap">
+<a class="brand" href="../../index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a aria-current="true" href="../../index.html#books">目录</a>
+<a  href="../../concepts.html">概念与关系</a>
+<a  href="../../examples.html">例与反例</a>
+<a  href="../../exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+
+
+<div class="layout"><aside><a href="../../algebra.html">代数与数论</a>
+<div class="ch"><a href="../../algebra-chapter-20.html">第二十章 Galois 理论</a></div>
+
+<a class="toc"  href="../../algebra-20-1.html"><span>20.1</span>分裂域</a>
+
+<a class="toc"  href="../../algebra-20-2.html"><span>20.2</span>可分扩张</a>
+
+<a class="toc"  href="../../algebra-20-3.html"><span>20.3</span>正规扩张</a>
+
+<a class="toc"  href="../../algebra-20-4.html"><span>20.4</span>Galois 扩张</a>
+
+<a class="toc"  href="../../algebra-20-5.html"><span>20.5</span>无限 Galois 扩张</a>
+
+<a class="toc"  href="../../algebra-20-6.html"><span>20.6</span>有限域</a>
+
+<a class="toc"  href="../../algebra-20-7.html"><span>20.7</span>分圆域</a>
+
+<a class="toc"  href="../../algebra-20-8.html"><span>20.8</span>一元多项式方程的可解性</a>
+
+<a class="toc"  href="../../algebra-20-9.html"><span>20.9</span>计算多项式的 Galois 群</a>
+
+<a class="toc"  href="../../algebra-20-10.html"><span>20.10</span>尺规作图</a>
+
+<a class="toc" aria-current="page" href="../../algebra-20-11.html"><span>20.11</span>习题</a>
+</aside>
+<div class="reader">
+<div class="crumb"><a href="../../algebra.html">代数与数论</a>
+ / <a href="../../algebra-part-4.html">代数结构</a>
+ / <a href="../../algebra-chapter-20.html">Galois 理论</a>
+ / § 20.11</div>
+<div class="note"><a href="../../algebra-20-11.html#algebra-20-11-exercise-15">← 返回原文 · 习题</a>　<button type="button" data-copy="019T">复制 019T 链接</button></div>
+<div class="prose"><h2 id="algebra-20-11-subsection-1">习题 A</h2><div id="algebra-20-11-exercise-15" class="exercise"><a href="../../tag/019T/">A15)</a><div><p id="algebra-20-11-paragraph-17">正 <span class="inline" id="algebra-20-11-formula-45"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn></mrow><annotation encoding="application/x-tex">9</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">9</span></span></span></span></span> 边形、正 <span class="inline" id="algebra-20-11-formula-46"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>13</mn></mrow><annotation encoding="application/x-tex">13</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">13</span></span></span></span></span> 边形和正 <span class="inline" id="algebra-20-11-formula-47"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn></mrow><annotation encoding="application/x-tex">15</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">15</span></span></span></span></span> 边形中，哪些可以用尺规作出？
+</p></div></div></div>
+
+
+
+</div></div>
+
+</main>
+<footer class="wrap"><a href="../../about.html" style="float:none">关于 CuberDest Project</a>　v0.2 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>
