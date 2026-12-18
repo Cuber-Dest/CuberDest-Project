@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同态与同构 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="atlas">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a  href="index.html#books">Books</a>
+<a aria-current="page" href="atlas.html">Atlas</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+<section class="atlas">
+<div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
+<h1>同态与同构</h1>
+
+<p>比较各类映射所保持的运算和结构.</p>
+<div class="atlas-grid"><a href="atlas-c0149.html">线性映射<small>线性空间与线性映射</small></a><a href="atlas-c0150.html">线性同构<small>线性空间与线性映射</small></a><a href="atlas-c0277.html">域同态<small>域论</small></a><a href="atlas-c0278.html">域嵌入<small>域论</small></a><a href="atlas-c0279.html">域同构<small>域论</small></a><a href="atlas-c0280.html">域自同构<small>域论</small></a><a href="atlas-c0302.html">环同态<small>环论</small></a><a href="atlas-c0303.html">环单同态<small>环论</small></a><a href="atlas-c0304.html">环满同态<small>环论</small></a><a href="atlas-c0305.html">环同构<small>环论</small></a><a href="atlas-c0350.html">群同态<small>群论</small></a><a href="atlas-c0351.html">群同构<small>群论</small></a><a href="atlas-c0401.html">模同态<small>模论</small></a><a href="atlas-c0473.html">李群同态<small>李群和李代数</small></a><a href="atlas-c0510.html">有向系统同态<small>交换环上的模</small></a><a href="atlas-c0578.html">复形同态<small>链复形</small></a><a href="atlas-c0757.html">微分同胚<small>流形</small></a></div>
+
+</section>
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.3 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>

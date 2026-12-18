@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分歧与赋值 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="atlas">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a  href="index.html#books">Books</a>
+<a aria-current="page" href="atlas.html">Atlas</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+<section class="atlas">
+<div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
+<h1>分歧与赋值</h1>
+
+<p>查阅素理想分解、赋值和局部域的算术数据.</p>
+<div class="atlas-grid"><a href="atlas-c0536.html">离散赋值环<small>整性与 Dedekind 整环</small></a><a href="atlas-c0568.html">绝对值<small>赋值与完备化</small></a><a href="atlas-c0569.html">绝对值等价<small>赋值与完备化</small></a><a href="atlas-c0570.html">素位<small>赋值与完备化</small></a><a href="atlas-c0571.html">Hensel域<small>局部域</small></a><a href="atlas-c0572.html">Hensel赋值环<small>局部域</small></a><a href="atlas-c0976.html">标准化离散赋值<small>整性与 Dedekind 整环</small></a><a href="atlas-c0977.html">局部参数<small>整性与 Dedekind 整环</small></a><a href="atlas-c0993.html">分歧指数<small>分歧理论</small></a><a href="atlas-c0994.html">剩余次数<small>分歧理论</small></a><a href="atlas-c0995.html">分裂个数<small>分歧理论</small></a><a href="atlas-c0996.html">不分歧<small>分歧理论</small></a><a href="atlas-c0997.html">分歧<small>分歧理论</small></a><a href="atlas-c0998.html">素理想完全分裂<small>分歧理论</small></a><a href="atlas-c0999.html">惯性<small>分歧理论</small></a><a href="atlas-c1000.html">完全分歧<small>分歧理论</small></a><a href="atlas-c1003.html">分解群<small>分歧理论</small></a><a href="atlas-c1004.html">惯性群<small>分歧理论</small></a><a href="atlas-c1008.html">分歧群<small>分歧理论</small></a><a href="atlas-c1009.html">野惯性群<small>分歧理论</small></a><a href="atlas-c1010.html">温分歧<small>分歧理论</small></a><a href="atlas-c1011.html">野分歧<small>分歧理论</small></a><a href="atlas-c1026.html">加法赋值<small>赋值与完备化</small></a><a href="atlas-c1027.html">赋值的剩余域<small>赋值与完备化</small></a><a href="atlas-c1028.html">离散赋值<small>赋值与完备化</small></a><a href="atlas-c1033.html">非Archimedes局部域<small>局部域</small></a><a href="atlas-c1144.html">不分歧扩张<small>局部扩张与分歧</small></a><a href="atlas-c1145.html">完全分歧扩张<small>局部扩张与分歧</small></a><a href="atlas-c1146.html">温分歧扩张<small>局部扩张与分歧</small></a></div>
+
+</section>
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.3 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>

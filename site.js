@@ -60,7 +60,7 @@ function search(){
  if(!q&&!filters.some(Boolean)){results.textContent='试试 Vitali、完备性、7.4.10 或 ra-vitali';return}
  const hits=pool.filter(x=>filters.every((v,i)=>!v||x[i+1]===v)&&x[9].includes(q))
  const exact=x=>/^[a-z0-9]{4}$/.test(q)&&/^m-[a-f0-9]{32} [A-Z0-9]{4}( |$)/.test(x[7])&&x[7].split(' ')[1].toLowerCase()===q
- const score=x=>exact(x)?5:q&&x[11].includes(q)?4:x[10]===q?3:x[10].includes(q)?2:norm(x[5]).includes(q)?1:0
+ const score=x=>exact(x)?8:x[2]==='Atlas'&&x[10]===q?7:x[2]==='Atlas'&&x[7].split(' · ').some(alias=>norm(alias)===q)?6:q&&x[11].includes(q)?4:x[10]===q?3:x[10].includes(q)?2:norm(x[5]).includes(q)?1:0
  if(q)hits.sort((a,b)=>score(b)-score(a))
  const note=document.createElement('p');note.textContent=hits.length+' 条结果';results.append(note)
  let cursor=0

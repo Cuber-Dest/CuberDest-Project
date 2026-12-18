@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谱与分解 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="atlas">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a  href="index.html#books">Books</a>
+<a aria-current="page" href="atlas.html">Atlas</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+<section class="atlas">
+<div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
+<h1>谱与分解</h1>
+
+<p>对照有限维特征值及算子可逆性定义的各种谱.</p>
+<div class="atlas-grid"><a href="atlas-c0175.html">特征值<small>相似标准形</small></a><a href="atlas-c0176.html">特征向量<small>相似标准形</small></a><a href="atlas-c0177.html">特征子空间<small>相似标准形</small></a><a href="atlas-c0178.html">特征多项式<small>相似标准形</small></a><a href="atlas-c0179.html">代数重数<small>相似标准形</small></a><a href="atlas-c0180.html">几何重数<small>相似标准形</small></a><a href="atlas-c0182.html">可对角化<small>相似标准形</small></a><a href="atlas-c0184.html">最小多项式<small>相似标准形</small></a><a href="atlas-c0191.html">广义特征子空间<small>相似标准形</small></a><a href="atlas-c0192.html">广义特征向量<small>相似标准形</small></a><a href="atlas-c0699.html">算子的谱<small>线性算子与线性泛函</small></a><a href="atlas-c0700.html">预解集<small>线性算子与线性泛函</small></a><a href="atlas-c0701.html">预解式<small>线性算子与线性泛函</small></a><a href="atlas-c0702.html">点谱<small>线性算子与线性泛函</small></a><a href="atlas-c0703.html">连续谱<small>线性算子与线性泛函</small></a><a href="atlas-c0704.html">剩余谱<small>线性算子与线性泛函</small></a><a href="atlas-c0705.html">谱半径<small>线性算子与线性泛函</small></a><a href="atlas-c0869.html">谱分解（自伴算子）<small>内积空间</small></a><a href="atlas-c0870.html">有限维算子的谱<small>内积空间</small></a><a href="atlas-c1189.html">谱分解（可对角化算子）<small>相似标准形</small></a><a href="atlas-c1190.html">向量关于算子的最小多项式<small>相似标准形</small></a><a href="atlas-c1191.html">主分量的投影<small>相似标准形</small></a></div>
+
+</section>
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.3 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>

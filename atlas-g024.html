@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>域与扩张 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="atlas">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a  href="index.html#books">Books</a>
+<a aria-current="page" href="atlas.html">Atlas</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+<section class="atlas">
+<div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
+<h1>域与扩张</h1>
+
+<p>围绕扩张的生成、次数、代数性与闭包查阅.</p>
+<div class="atlas-grid"><a href="atlas-c0276.html">域<small>域论</small></a><a href="atlas-c0281.html">子域<small>域论</small></a><a href="atlas-c0046.html">域扩张<small>矩阵论</small></a><a href="atlas-c0282.html">中间域<small>域论</small></a><a href="atlas-c0284.html">扩张次数<small>域论</small></a><a href="atlas-c0285.html">有限扩张<small>域论</small></a><a href="atlas-c0286.html">无限扩张<small>域论</small></a><a href="atlas-c0287.html">数域<small>域论</small></a><a href="atlas-c0288.html">域的特征<small>域论</small></a><a href="atlas-c0289.html">素域<small>域论</small></a><a href="atlas-c0290.html">生成子域<small>域论</small></a><a href="atlas-c0291.html">有限生成扩张<small>域论</small></a><a href="atlas-c0292.html">代数元<small>域论</small></a><a href="atlas-c0293.html">超越元<small>域论</small></a><a href="atlas-c0294.html">代数扩张<small>域论</small></a><a href="atlas-c0295.html">超越扩张<small>域论</small></a><a href="atlas-c0296.html">相对代数闭包<small>域论</small></a><a href="atlas-c0297.html">代数闭域<small>域论</small></a><a href="atlas-c0298.html">代数闭包<small>域论</small></a><a href="atlas-c0433.html">分裂域<small>Galois 理论</small></a><a href="atlas-c0435.html">可分多项式<small>Galois 理论</small></a><a href="atlas-c0436.html">可分元<small>Galois 理论</small></a><a href="atlas-c0437.html">可分扩张<small>Galois 理论</small></a><a href="atlas-c0438.html">完美域<small>Galois 理论</small></a><a href="atlas-c0439.html">正规扩张<small>Galois 理论</small></a><a href="atlas-c0440.html">正规闭包<small>Galois 理论</small></a></div>
+
+</section>
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.3 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>

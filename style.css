@@ -238,3 +238,14 @@ tr:first-child td{border-top:1px solid}
  .reader .prose h1{font-size:26px}
 }
  .statement .tag-code{font:normal .7em monospace;color:inherit;opacity:.65;white-space:nowrap} [data-copy]{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+.atlas{max-width:940px;margin:36px auto;overflow-wrap:anywhere}
+.atlas h1,.atlas h2,.atlas-grid,.atlas-line,.atlas-ref,.atlas-more{font-family:var(--serif)}
+.atlas h2{font-size:21px;margin-top:1.8em}
+.atlas-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:0 32px;margin-top:24px}
+.atlas-grid a,.atlas-line,.atlas-ref,.atlas-more{display:block;border-top:1px solid var(--line);padding:14px 0;font-size:18px}
+.atlas small{display:block;color:var(--muted);font:14px/1.65 var(--sans);margin-top:5px}
+.atlas-ref p{margin:.2em 0}
+.atlas-more{margin-top:32px;font-size:16px;line-height:2}
+.atlas-more summary{color:var(--muted);cursor:pointer}
+@media(max-width:960px){nav{gap:14px;margin-left:0}}
+@media(max-width:500px){nav{gap:0;justify-content:space-between;font-size:clamp(12px,3.5vw,14px)}}
