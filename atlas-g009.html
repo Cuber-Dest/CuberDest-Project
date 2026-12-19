@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>多重线性结构 · CuberDest Project</title>
+<title>多重线性 · CuberDest Project</title>
 <script>
 let scheme
 try { scheme=localStorage.getItem('lecture-theme') } catch {}
@@ -30,12 +30,98 @@ document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
 <main class="wrap">
 
 
+
+
 <section class="atlas">
 <div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
-<h1>多重线性结构</h1>
+<h1>多重线性</h1>
 
-<p>比较多重线性、对称性与交错性如何进入张量和形式.</p>
-<div class="atlas-grid"><a href="atlas-c0195.html">双线性配对<small>双线性型</small></a><a href="atlas-c0196.html">双线性型<small>双线性型</small></a><a href="atlas-c0246.html">多重线性映射<small>多重线性代数</small></a><a href="atlas-c0247.html">对称多重线性映射<small>多重线性代数</small></a><a href="atlas-c0248.html">交错多重线性映射<small>多重线性代数</small></a><a href="atlas-c0249.html">对称化<small>多重线性代数</small></a><a href="atlas-c0250.html">交错化<small>多重线性代数</small></a><a href="atlas-c0251.html">向量空间的张量积<small>多重线性代数</small></a><a href="atlas-c0252.html">纯张量<small>多重线性代数</small></a><a href="atlas-c0253.html">典范双线性映射<small>多重线性代数</small></a><a href="atlas-c0255.html">张量幂<small>多重线性代数</small></a><a href="atlas-c0256.html">混合张量<small>多重线性代数</small></a><a href="atlas-c0261.html">张量代数<small>多重线性代数</small></a><a href="atlas-c0264.html">对称代数<small>多重线性代数</small></a><a href="atlas-c0265.html">对称幂<small>多重线性代数</small></a><a href="atlas-c0266.html">外代数<small>多重线性代数</small></a><a href="atlas-c0267.html">外幂<small>多重线性代数</small></a><a href="atlas-c0273.html">交错形式<small>多重线性代数</small></a><a href="atlas-c0733.html">协变张量<small>Euclidean空间</small></a><a href="atlas-c0734.html">对称协变张量<small>Euclidean空间</small></a><a href="atlas-c0735.html">交错协变张量<small>Euclidean空间</small></a><a href="atlas-c0736.html">交错形式的外积<small>Euclidean空间</small></a><a href="atlas-c0909.html">模的张量积<small>模论</small></a><a href="atlas-c0420.html">平衡映射<small>模论</small></a><a href="atlas-c1196.html">体积形式的拉回<small>多重线性代数</small></a><a href="atlas-c1198.html">洗牌置换<small>多重线性代数</small></a></div>
+
+<div class="nav-full">
+<div class="nav-rows">
+
+<div class="nav-row">
+<div class="nav-label">映射</div>
+<div class="nav-links">
+<a href="atlas-c0246.html">多重线性映射</a>
+
+<a href="atlas-c0872.html">双线性映射</a>
+
+<a href="atlas-c0195.html">双线性配对</a>
+
+<a href="atlas-c0196.html">双线性型</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">对称性</div>
+<div class="nav-links">
+<a href="atlas-c0247.html">对称多重线性映射</a>
+
+<a href="atlas-c0248.html">交错多重线性映射</a>
+
+<a href="atlas-c0249.html">对称化</a>
+
+<a href="atlas-c0250.html">交错化</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">张量积</div>
+<div class="nav-links">
+<a href="atlas-c0251.html">向量空间的张量积</a>
+
+<a href="atlas-c0909.html">模的张量积</a>
+
+<a href="atlas-c0960.html">交换环上模的张量积</a>
+
+<a href="atlas-c0961.html">多重张量积</a>
+
+<a href="atlas-c0420.html">平衡映射</a>
+
+<a href="atlas-c0252.html">纯张量</a>
+
+<a href="atlas-c0253.html">典范双线性映射</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">张量代数与商</div>
+<div class="nav-links">
+<a href="atlas-c0261.html">张量代数</a>
+
+<a href="atlas-c0264.html">对称代数</a>
+
+<a href="atlas-c0266.html">外代数</a>
+
+<a href="atlas-c0255.html">张量幂</a>
+
+<a href="atlas-c0265.html">对称幂</a>
+
+<a href="atlas-c0267.html">外幂</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">张量与形式</div>
+<div class="nav-links">
+<a href="atlas-c0256.html">混合张量</a>
+
+<a href="atlas-c0733.html">协变张量</a>
+
+<a href="atlas-c0734.html">对称协变张量</a>
+
+<a href="atlas-c0735.html">交错协变张量</a>
+
+<a href="atlas-c0273.html">交错形式</a>
+
+<a href="atlas-c0736.html">交错形式的外积</a>
+</div>
+</div>
+
+</div>
+</div>
+<div class="portal-back"><a href="atlas-p003.html">映射</a></div>
 
 </section>
 </main>

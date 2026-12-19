@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>张量积 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="atlas">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a  href="index.html#books">Books</a>
+<a aria-current="page" href="atlas.html">Atlas</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+<section class="atlas">
+<div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
+<h1>张量积</h1>
+
+<p class="status">概念家族　·　<a href="atlas-g008.html">张量积导航框</a></p>
+
+<div class="nav-row"><div class="nav-label">向量空间</div>
+<div><a class="family-choice" href="atlas-c0251.html">向量空间的张量积</a>
+<small><a href="algebra-15-2.html#algebra-15-2-definition-1">代数与数论 · 多重线性代数 · 张量积</a>　<a href="tag/00NL/">00NL</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">右模与左模</div>
+<div><a class="family-choice" href="atlas-c0909.html">模的张量积</a>
+<small><a href="algebra-19-4.html#algebra-19-4-paragraph-13">代数与数论 · 模论 · 张量积、双模与换环</a>　<a href="tag/014Q/">014Q</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">交换环上的模</div>
+<div><a class="family-choice" href="atlas-c0960.html">交换环上模的张量积</a>
+<small><a href="algebra-25-3.html#algebra-25-3-paragraph-4">代数与数论 · 交换环上的模 · 标量限制与扩张</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">多个模</div>
+<div><a class="family-choice" href="atlas-c0961.html">多重张量积</a>
+<small><a href="algebra-25-3.html#algebra-25-3-paragraph-11">代数与数论 · 交换环上的模 · 标量限制与扩张</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">代数</div>
+<div><a class="family-choice" href="atlas-c0963.html">代数的张量积</a>
+<small><a href="algebra-25-3.html#algebra-25-3-paragraph-99">代数与数论 · 交换环上的模 · 标量限制与扩张</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">同一群的表示</div>
+<div><a class="family-choice" href="atlas-c0460.html">表示的张量积</a>
+<small><a href="algebra-21-1.html#algebra-21-1-definition-5">代数与数论 · 表示通论 · 群的线性表示</a>　<a href="tag/01BP/">01BP</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">直积群的表示</div>
+<div><a class="family-choice" href="atlas-c0466.html">表示的外张量积</a>
+<small><a href="algebra-21-3.html#algebra-21-3-definition-1">代数与数论 · 表示通论 · 子群与诱导表示</a>　<a href="tag/01CG/">01CG</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">李代数的表示</div>
+<div><a class="family-choice" href="atlas-c0937.html">李代数表示的张量积</a>
+<small><a href="algebra-23-2.html#algebra-23-2-paragraph-43">代数与数论 · 李群和李代数 · 李代数</a></small></div></div>
+
+
+</section>
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.3 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>

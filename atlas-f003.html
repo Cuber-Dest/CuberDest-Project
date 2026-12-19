@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谱 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="atlas">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a  href="index.html#books">Books</a>
+<a aria-current="page" href="atlas.html">Atlas</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+<section class="atlas">
+<div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
+<h1>谱</h1>
+
+<p class="status">概念家族　·　<a href="atlas-g032.html">谱导航框</a></p>
+
+<div class="nav-row"><div class="nav-label">有限维线性算子</div>
+<div><a class="family-choice" href="atlas-c0870.html">有限维算子的谱</a>
+<small><a href="algebra-14-4.html#algebra-14-4-paragraph-28">代数与数论 · 内积空间 · 谱定理</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">正规算子的谱分解</div>
+<div><a class="family-choice" href="atlas-c0869.html">谱分解（正规算子）</a>
+<small><a href="algebra-14-4.html#algebra-14-4-paragraph-26">代数与数论 · 内积空间 · 谱定理</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">赋范空间中的算子</div>
+<div><a class="family-choice" href="atlas-c0699.html">算子的谱</a>
+<small><a href="analysis-18-6.html#analysis-18-6-definition-3">分析与微分方程 · 线性算子与线性泛函 · 有界线性算子的谱</a>　<a href="tag/027L/">027L</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">点谱</div>
+<div><a class="family-choice" href="atlas-c0702.html">点谱</a>
+<small><a href="analysis-18-6.html#analysis-18-6-definition-4">分析与微分方程 · 线性算子与线性泛函 · 有界线性算子的谱</a>　<a href="tag/027M/">027M</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">连续谱</div>
+<div><a class="family-choice" href="atlas-c0703.html">连续谱</a>
+<small><a href="analysis-18-6.html#analysis-18-6-definition-4">分析与微分方程 · 线性算子与线性泛函 · 有界线性算子的谱</a>　<a href="tag/027M/">027M</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">剩余谱</div>
+<div><a class="family-choice" href="atlas-c0704.html">剩余谱</a>
+<small><a href="analysis-18-6.html#analysis-18-6-definition-4">分析与微分方程 · 线性算子与线性泛函 · 有界线性算子的谱</a>　<a href="tag/027M/">027M</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">交换环的素理想</div>
+<div><a class="family-choice" href="atlas-c0948.html">素谱</a>
+<small><a href="algebra-24-3.html#algebra-24-3-paragraph-8">代数与数论 · 交换环 · 素理想与极大理想</a></small></div></div>
+
+<div class="nav-row"><div class="nav-label">交换环的极大理想</div>
+<div><a class="family-choice" href="atlas-c0949.html">极大谱</a>
+<small><a href="algebra-24-3.html#algebra-24-3-paragraph-10">代数与数论 · 交换环 · 素理想与极大理想</a></small></div></div>
+
+
+</section>
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.3 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>

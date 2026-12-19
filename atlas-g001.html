@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>环与代数 · CuberDest Project</title>
+<title>环 · CuberDest Project</title>
 <script>
 let scheme
 try { scheme=localStorage.getItem('lecture-theme') } catch {}
@@ -30,12 +30,137 @@ document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
 <main class="wrap">
 
 
+
+
 <section class="atlas">
 <div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
-<h1>环与代数</h1>
+<h1>环</h1>
 
-<p>从乘法公理、单位元和交换性区分环及其附加结构.</p>
-<div class="atlas-grid"><a href="atlas-c0300.html">环<small>环论</small></a><a href="atlas-c0301.html">交换环<small>环论</small></a><a href="atlas-c0308.html">子环<small>环论</small></a><a href="atlas-c0315.html">零因子<small>环论</small></a><a href="atlas-c0316.html">整环<small>环论</small></a><a href="atlas-c0343.html">多项式环<small>环论</small></a><a href="atlas-c0344.html">形式幂级数环<small>环论</small></a><a href="atlas-c0400.html">环上的代数<small>模论</small></a><a href="atlas-c0498.html">交换代数<small>交换环上的模</small></a><a href="atlas-c0495.html">Boolean环<small>交换环</small></a><a href="atlas-c0489.html">约化环<small>交换环</small></a><a href="atlas-c0886.html">无幺环<small>环论</small></a><a href="atlas-c0943.html">零环<small>交换环</small></a><a href="atlas-c0891.html">除环<small>环论</small></a><a href="atlas-c0697.html">Banach代数<small>线性算子与线性泛函</small></a><a href="atlas-c0342.html">Noether环<small>环论</small></a><a href="atlas-c0483.html">局部环<small>交换环</small></a><a href="atlas-c0537.html">Dedekind整环<small>整性与 Dedekind 整环</small></a><a href="atlas-c0530.html">Artin环<small>链条件</small></a><a href="atlas-c1200.html">多元多项式环<small>环论</small></a></div>
+
+<div class="nav-full">
+<div class="nav-rows">
+
+<div class="nav-row">
+<div class="nav-label">基本结构</div>
+<div class="nav-links">
+<a href="atlas-c0300.html">环</a>
+
+<a href="atlas-c0301.html">交换环</a>
+
+<a href="atlas-c0316.html">整环</a>
+
+<a href="atlas-c0891.html">除环</a>
+
+<a href="atlas-c0276.html">域</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">特征</div>
+<div class="nav-links">
+<a href="atlas-c0314.html">环的特征</a>
+
+<a href="atlas-c0288.html">域的特征</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">特殊环</div>
+<div class="nav-links">
+<a href="atlas-c0483.html">局部环</a>
+
+<a href="atlas-c0342.html">Noether环</a>
+
+<a href="atlas-c0530.html">Artin环</a>
+
+<a href="atlas-c0537.html">Dedekind整环</a>
+
+<a href="atlas-c0495.html">Boolean环</a>
+
+<a href="atlas-c0489.html">约化环</a>
+
+<a href="atlas-c0485.html">半局部环</a>
+
+<a href="atlas-c0552.html">正则局部环</a>
+
+<a href="atlas-c0943.html">零环</a>
+
+<a href="atlas-c0886.html">无幺环</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">相关对象</div>
+<div class="nav-links">
+<a href="atlas-c0308.html">子环</a>
+
+<a href="atlas-c0312.html">理想</a>
+
+<a href="atlas-c0320.html">素理想</a>
+
+<a href="atlas-c0321.html">极大理想</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">环中元素</div>
+<div class="nav-links">
+<a href="atlas-c0315.html">零因子</a>
+
+<a href="atlas-c0329.html">单位</a>
+
+<a href="atlas-c0945.html">幂零元</a>
+
+<a href="atlas-c0944.html">正则元</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">整性</div>
+<div class="nav-links">
+<a href="atlas-c0325.html">整元</a>
+
+<a href="atlas-c0972.html">整扩张</a>
+
+<a href="atlas-c0326.html">整闭包</a>
+
+<a href="atlas-c0327.html">整闭整环</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">相关构造</div>
+<div class="nav-links">
+<a href="atlas-c0318.html">商环</a>
+
+<a href="atlas-c0343.html">多项式环</a>
+
+<a href="atlas-c0511.html">环的局部化</a>
+
+<a href="atlas-c0963.html">代数的张量积</a>
+
+<a href="atlas-c0344.html">形式幂级数环</a>
+
+<a href="atlas-c1200.html">多元多项式环</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">相关映射</div>
+<div class="nav-links">
+<a href="atlas-c0302.html">环同态</a>
+
+<a href="atlas-c0305.html">环同构</a>
+
+<a href="atlas-c0306.html">环同态的核</a>
+
+<a href="atlas-c0307.html">环同态的像</a>
+</div>
+</div>
+
+</div>
+</div>
+<div class="portal-back"><a href="atlas-p001.html">数学结构</a></div>
 
 </section>
 </main>

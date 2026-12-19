@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>几何 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="atlas">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a  href="index.html#books">Books</a>
+<a aria-current="page" href="atlas.html">Atlas</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+<section class="atlas">
+<div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
+<h1>几何</h1>
+
+<div class="portal-list">
+
+<div class="nav-row"><h2><a href="atlas-g039.html">流形</a></h2>
+<div class="nav-links"><a href="atlas-c0750.html">拓扑流形</a><a href="atlas-c0753.html">光滑流形</a><a href="atlas-c0747.html">坐标卡</a><a href="atlas-c0752.html">地图集</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g075.html">切空间</a></h2>
+<div class="nav-links"><a href="atlas-c0728.html">欧氏空间的切空间</a><a href="atlas-c0767.html">流形的切空间</a><a href="atlas-c0737.html">余切空间</a><a href="atlas-c1134.html">切丛</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g041.html">微分形式</a></h2>
+<div class="nav-links"><a href="atlas-c0740.html">微分形式</a><a href="atlas-c0741.html">外微分</a><a href="atlas-c0742.html">闭形式</a><a href="atlas-c0743.html">恰当形式</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g042.html">向量场</a></h2>
+<div class="nav-links"><a href="atlas-c1135.html">光滑向量场</a><a href="atlas-c0480.html">向量场的李括号</a><a href="atlas-c0793.html">积分曲线</a><a href="atlas-c1136.html">局部流</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g059.html">向量丛</a></h2>
+<div class="nav-links"><a href="atlas-c0782.html">光滑向量丛</a><a href="atlas-c0786.html">局部平凡化</a><a href="atlas-c1134.html">切丛</a><a href="atlas-c0787.html">向量丛的截面</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g080.html">子流形</a></h2>
+<div class="nav-links"><a href="atlas-c0771.html">正规子流形</a><a href="atlas-c0773.html">适配坐标卡</a><a href="atlas-c0772.html">子流形的余维数</a><a href="atlas-c0779.html">浸入</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g040.html">微分</a></h2>
+<div class="nav-links"><a href="atlas-c0768.html">光滑映射的微分</a><a href="atlas-c0739.html">函数的微分</a><a href="atlas-c0779.html">浸入</a><a href="atlas-c0780.html">浸没</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g043.html">空间曲线</a></h2>
+<div class="nav-links"><a href="atlas-c0722.html">正则参数曲线</a><a href="atlas-c0725.html">Frenet标架</a><a href="atlas-c1120.html">曲率</a><a href="atlas-c1121.html">挠率</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g047.html">曲面</a></h2>
+<div class="nav-links"><a href="atlas-c0716.html">柱面</a><a href="atlas-c0718.html">锥面</a><a href="atlas-c0720.html">直纹面</a><a href="atlas-c0719.html">旋转面</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g038.html">仿射代数集</a></h2>
+<div class="nav-links"><a href="atlas-c0956.html">仿射代数集</a><a href="atlas-c0957.html">仿射簇</a><a href="atlas-c0959.html">坐标环</a><a href="atlas-c0583.html">正则函数（代数几何）</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g067.html">张量</a></h2>
+<div class="nav-links"><a href="atlas-c0255.html">张量幂</a><a href="atlas-c0256.html">混合张量</a><a href="atlas-c0257.html">缩并</a><a href="atlas-c0876.html">张量的分量</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g049.html">共形映射</a></h2>
+<div class="nav-links"><a href="atlas-c1177.html">共形</a><a href="atlas-c0617.html">Möbius变换</a><a href="atlas-c1203.html">交比（依次送至∞、0、1）</a><a href="atlas-c1223.html">交比（依次送至0、1、∞）</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g048.html">二次型</a></h2>
+<div class="nav-links"><a href="atlas-c0204.html">二次型</a><a href="atlas-c0205.html">极化双线性型</a><a href="atlas-c0863.html">正惯性指数</a><a href="atlas-c1039.html">行列式平方类</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g060.html">拉回</a></h2>
+<div class="nav-links"><a href="atlas-c1131.html">函数的拉回</a><a href="atlas-c0170.html">对偶映射</a><a href="atlas-c0881.html">交错形式的拉回</a><a href="atlas-c1196.html">体积形式的拉回</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g023.html">李群与李代数</a></h2>
+<div class="nav-links"><a href="atlas-c0472.html">李群</a><a href="atlas-c0479.html">李群的李代数</a><a href="atlas-c0480.html">向量场的李括号</a><a href="atlas-c0475.html">李代数</a></div></div>
+
+</div>
+
+</section>
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.3 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>

@@ -30,20 +30,278 @@ document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
 <main class="wrap">
 
 
+
+
 <section class="atlas">
 <div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
 <h1>模的张量积</h1>
 
-<p class="status">tensor product of modules · tensor product · 张量积</p>
-<h2>出处</h2>
-
+<p class="status">tensor product of modules</p>
+<div class="nav-links">概念家族<a href="atlas-f001.html">张量积</a></div>
+<h2>定义出处</h2>
 <div class="atlas-ref">
 <small>代数与数论 · 代数结构</small>
 <p><a href="algebra-19-4.html#algebra-19-4-paragraph-13">模论 · 张量积、双模与换环</a></p>
 <a href="tag/014Q/">Tag 014Q</a>　
-<a href="algebra-19-4.html#algebra-19-4-paragraph-13">环境内定义 · 定理 19.4.3  </a></div>
+<a href="algebra-19-4.html#algebra-19-4-paragraph-13">正文定义 · 定理 19.4.3  </a>
+<small>右模与左模，平衡映射的泛性质</small>
+</div>
 
-<h2>相关概念集</h2><a class="atlas-line" href="atlas-g006.html">模<small>比较模的生成、分解以及提升和保持正合的条件.</small></a><a class="atlas-line" href="atlas-g008.html">张量积<small>对照向量空间、一般模、交换环上的模、代数与表示中的构造.</small></a><a class="atlas-line" href="atlas-g009.html">多重线性结构<small>比较多重线性、对称性与交错性如何进入张量和形式.</small></a>
+
+
+
+
+<section class="atlas-more" aria-label="Atlas 导航">
+
+
+<details class="navbox" open>
+<summary>张量积</summary>
+<a class="nav-all" href="atlas-g008.html">查看全部 19 项</a>
+
+<div class="nav-rows">
+
+<div class="nav-row">
+<div class="nav-label">基本语境</div>
+<div class="nav-links">
+<a href="atlas-c0251.html">向量空间的张量积</a>
+
+<a href="atlas-c0909.html" class="here" aria-current="true">模的张量积</a>
+
+<a href="atlas-c0963.html">代数的张量积</a>
+
+<a href="atlas-c0960.html">交换环上模的张量积</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">映射与关系</div>
+<div class="nav-links">
+<a href="atlas-c0872.html">双线性映射</a>
+
+<a href="atlas-c0420.html">平衡映射</a>
+
+<a href="atlas-c0253.html">典范双线性映射</a>
+
+<a href="atlas-c0908.html">平衡关系</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">张量</div>
+<div class="nav-links">
+<a href="atlas-c0252.html">纯张量</a>
+
+<a href="atlas-c0961.html">多重张量积</a>
+
+<a href="atlas-c0255.html">张量幂</a>
+
+<a href="atlas-c0873.html">Kronecker积</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">模论</div>
+<div class="nav-links">
+<a href="atlas-c0405.html">商模</a>
+
+<a href="atlas-c0409.html">模的直和</a>
+
+<a href="atlas-c1233.html">模同态集合</a>
+
+<a href="atlas-c0504.html">平坦模</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">表示</div>
+<div class="nav-links">
+<a href="atlas-c0460.html">表示的张量积</a>
+
+<a href="atlas-c0466.html">表示的外张量积</a>
+
+<a href="atlas-c0937.html">李代数表示的张量积</a>
+</div>
+</div>
+
+</div>
+
+<div class="portal-back"><a href="atlas-g050.html">数学构造</a></div>
+</details>
+
+<details class="navbox">
+<summary>模</summary>
+<a class="nav-all" href="atlas-g006.html">查看全部 35 项</a>
+
+<div class="nav-rows">
+
+<div class="nav-row">
+<div class="nav-label">基本对象</div>
+<div class="nav-links">
+<a href="atlas-c0398.html">模</a>
+
+<a href="atlas-c0404.html">子模</a>
+
+<a href="atlas-c0405.html">商模</a>
+
+<a href="atlas-c0399.html">右模</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">特殊类型</div>
+<div class="nav-links">
+<a href="atlas-c0411.html">自由模</a>
+
+<a href="atlas-c0423.html">投射模</a>
+
+<a href="atlas-c0504.html">平坦模</a>
+
+<a href="atlas-c0904.html">有限生成模</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">构造</div>
+<div class="nav-links">
+<a href="atlas-c0409.html">模的直和</a>
+
+<a href="atlas-c0909.html" class="here" aria-current="true">模的张量积</a>
+
+<a href="atlas-c0964.html">模的局部化</a>
+
+<a href="atlas-c0408.html">模的直积</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">同态</div>
+<div class="nav-links">
+<a href="atlas-c0401.html">模同态</a>
+
+<a href="atlas-c1233.html">模同态集合</a>
+
+<a href="atlas-c0402.html">模同态的核</a>
+
+<a href="atlas-c0403.html">模同态的像</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">生成与零化子</div>
+<div class="nav-links">
+<a href="atlas-c0406.html">生成子模</a>
+
+<a href="atlas-c0412.html">自由模的基</a>
+
+<a href="atlas-c0407.html">模的零化子</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">正合列</div>
+<div class="nav-links">
+<a href="atlas-c0415.html">模的短正合列</a>
+
+<a href="atlas-c0416.html">分裂正合列</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">挠性</div>
+<div class="nav-links">
+<a href="atlas-c0428.html">挠元</a>
+
+<a href="atlas-c0429.html">挠子模</a>
+
+<a href="atlas-c0430.html">挠模</a>
+
+<a href="atlas-c0431.html">无挠模</a>
+</div>
+</div>
+
+</div>
+
+<div class="portal-back"><a href="atlas-p001.html">数学结构</a></div>
+</details>
+
+<details class="navbox">
+<summary>多重线性</summary>
+<a class="nav-all" href="atlas-g009.html">查看全部 27 项</a>
+
+<div class="nav-rows">
+
+<div class="nav-row">
+<div class="nav-label">映射</div>
+<div class="nav-links">
+<a href="atlas-c0246.html">多重线性映射</a>
+
+<a href="atlas-c0872.html">双线性映射</a>
+
+<a href="atlas-c0195.html">双线性配对</a>
+
+<a href="atlas-c0196.html">双线性型</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">对称性</div>
+<div class="nav-links">
+<a href="atlas-c0247.html">对称多重线性映射</a>
+
+<a href="atlas-c0248.html">交错多重线性映射</a>
+
+<a href="atlas-c0249.html">对称化</a>
+
+<a href="atlas-c0250.html">交错化</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">张量积</div>
+<div class="nav-links">
+<a href="atlas-c0251.html">向量空间的张量积</a>
+
+<a href="atlas-c0909.html" class="here" aria-current="true">模的张量积</a>
+
+<a href="atlas-c0960.html">交换环上模的张量积</a>
+
+<a href="atlas-c0961.html">多重张量积</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">张量代数与商</div>
+<div class="nav-links">
+<a href="atlas-c0261.html">张量代数</a>
+
+<a href="atlas-c0264.html">对称代数</a>
+
+<a href="atlas-c0266.html">外代数</a>
+
+<a href="atlas-c0255.html">张量幂</a>
+</div>
+</div>
+
+<div class="nav-row">
+<div class="nav-label">张量与形式</div>
+<div class="nav-links">
+<a href="atlas-c0256.html">混合张量</a>
+
+<a href="atlas-c0733.html">协变张量</a>
+
+<a href="atlas-c0734.html">对称协变张量</a>
+
+<a href="atlas-c0735.html">交错协变张量</a>
+</div>
+</div>
+
+</div>
+
+<div class="portal-back"><a href="atlas-p003.html">映射</a></div>
+</details>
+
+</section>
+
 
 </section>
 </main>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数学构造 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="atlas">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a  href="index.html#books">Books</a>
+<a aria-current="page" href="atlas.html">Atlas</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+<section class="atlas">
+<div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
+<h1>数学构造</h1>
+
+<div class="portal-list">
+
+<div class="nav-row"><h2><a href="atlas-g011.html">商</a></h2>
+<div class="nav-links"><a href="atlas-c0004.html">商集</a><a href="atlas-c0368.html">商群</a><a href="atlas-c0318.html">商环</a><a href="atlas-c0405.html">商模</a><a href="atlas-c0163.html">商空间（线性空间）</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g010.html">直积</a></h2>
+<div class="nav-links"><a href="atlas-c0805.html">集合的直积</a><a href="atlas-c0390.html">群的外直积</a><a href="atlas-c0408.html">模的直积</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g069.html">直和</a></h2>
+<div class="nav-links"><a href="atlas-c0160.html">线性空间的直和</a><a href="atlas-c0409.html">模的直和</a><a href="atlas-c1202.html">有限个Abel群的直和</a><a href="atlas-c0931.html">李代数的直和</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g008.html">张量积</a></h2>
+<div class="nav-links"><a href="atlas-c0251.html">向量空间的张量积</a><a href="atlas-c0909.html">模的张量积</a><a href="atlas-c0963.html">代数的张量积</a><a href="atlas-c0420.html">平衡映射</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g012.html">局部化</a></h2>
+<div class="nav-links"><a href="atlas-c0511.html">环的局部化</a><a href="atlas-c0483.html">局部环</a><a href="atlas-c0513.html">素理想处的剩余域</a><a href="atlas-c0964.html">模的局部化</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g070.html">完备化</a></h2>
+<div class="nav-links"><a href="atlas-c0654.html">度量空间的完备化</a><a href="atlas-c0542.html">模的进完备化</a><a href="atlas-c0917.html">整数的逆有限完备化</a><a href="atlas-c1030.html">赋值域的完备化</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g046.html">标量变换</a></h2>
+<div class="nav-links"><a href="atlas-c0046.html">域扩张</a><a href="atlas-c0421.html">限制标量</a><a href="atlas-c0422.html">扩充标量</a><a href="atlas-c0964.html">模的局部化</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g061.html">直极限与逆极限</a></h2>
+<div class="nav-links"><a href="atlas-c0509.html">有向直极限</a><a href="atlas-c0541.html">逆极限</a><a href="atlas-c0588.html">预层的茎</a><a href="atlas-c0917.html">整数的逆有限完备化</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g058.html">分裂</a></h2>
+<div class="nav-links"><a href="atlas-c0396.html">群扩张的分裂</a><a href="atlas-c0416.html">分裂正合列</a><a href="atlas-c0417.html">截面（模）</a><a href="atlas-c0161.html">补空间</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g079.html">滤过</a></h2>
+<div class="nav-links"><a href="atlas-c0544.html">理想滤过</a><a href="atlas-c0979.html">进拓扑</a><a href="atlas-c0546.html">伴随分次环</a><a href="atlas-c0542.html">模的进完备化</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g015.html">对偶</a></h2>
+<div class="nav-links"><a href="atlas-c0166.html">对偶空间</a><a href="atlas-c0679.html">连续对偶空间</a><a href="atlas-c0737.html">余切空间</a><a href="atlas-c1043.html">Pontryagin对偶群</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g071.html">同调</a></h2>
+<div class="nav-links"><a href="atlas-c0576.html">链复形</a><a href="atlas-c0577.html">同调群</a><a href="atlas-c0581.html">Ext函子</a><a href="atlas-c0582.html">Tor函子</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g060.html">拉回</a></h2>
+<div class="nav-links"><a href="atlas-c1131.html">函数的拉回</a><a href="atlas-c0170.html">对偶映射</a><a href="atlas-c0881.html">交错形式的拉回</a><a href="atlas-c1196.html">体积形式的拉回</a></div></div>
+
+</div>
+
+</section>
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.3 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>

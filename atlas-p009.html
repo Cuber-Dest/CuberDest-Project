@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分析 · CuberDest Project</title>
+<script>
+let scheme
+try { scheme=localStorage.getItem('lecture-theme') } catch {}
+document.documentElement.dataset.theme = scheme==='dark'||scheme==='light'
+  ? scheme : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+</script>
+<link rel="stylesheet" href="katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body class="atlas">
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html">CuberDest Project</a>
+<nav aria-label="主导航">
+<a  href="index.html#books">Books</a>
+<a aria-current="page" href="atlas.html">Atlas</a>
+<a  href="concepts.html">概念与关系</a>
+<a  href="examples.html">例与反例</a>
+<a  href="exercises.html">习题</a>
+</nav>
+<button class="search" data-open aria-label="搜索 CuberDest Project" aria-keyshortcuts="/" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>/</kbd></button>
+<button class="theme" aria-label="夜间模式" title="切换夜间模式">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14a9 9 0 1 1-11-11 8 8 0 0 0 11 11Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div></header>
+<dialog aria-label="搜索 CuberDest Project"><div class="dialogbar"><input type="search" id="query" placeholder="搜索定理、正文或标签" aria-label="搜索 CuberDest Project"><button data-close>关闭</button></div><div class="selects"><select aria-label="分册" id="volume"><option value="">全部分册</option><option value="algebra">代数与数论</option><option value="analysis">分析与微分方程</option><option value="geometry">几何与拓扑</option></select><select aria-label="分支" id="branch"><option value="">全部分支</option></select><select aria-label="类型" id="kind"><option value="">全部类型</option></select></div><div id="results"></div></dialog>
+<main class="wrap">
+
+
+
+
+<section class="atlas">
+<div class="crumb"><a href="atlas.html">Atlas</a>　<a href="atlas-index.html">概念索引</a>　<a href="atlas-definitions.html">定义索引</a></div>
+<h1>分析</h1>
+
+<div class="portal-list">
+
+<div class="nav-row"><h2><a href="atlas-g055.html">度量空间</a></h2>
+<div class="nav-links"><a href="atlas-c0635.html">度量空间</a><a href="atlas-c0638.html">开球</a><a href="atlas-c0641.html">稠密集</a><a href="atlas-c0646.html">连续映射</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g056.html">赋范空间</a></h2>
+<div class="nav-links"><a href="atlas-c0663.html">赋范空间</a><a href="atlas-c0664.html">Banach空间</a><a href="atlas-c0672.html">Hilbert空间</a><a href="atlas-c0677.html">有界线性算子</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g036.html">Lebesgue 积分</a></h2>
+<div class="nav-links"><a href="atlas-c0599.html">Lebesgue测度</a><a href="atlas-c0600.html">可测函数</a><a href="atlas-c1166.html">Lebesgue积分</a><a href="atlas-c0615.html">Lᵖ空间</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g037.html">全纯函数</a></h2>
+<div class="nav-links"><a href="atlas-c0619.html">全纯函数</a><a href="atlas-c1082.html">整函数</a><a href="atlas-c0628.html">亚纯函数</a><a href="atlas-c0629.html">留数</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g045.html">常微分方程</a></h2>
+<div class="nav-links"><a href="atlas-c1147.html">微分方程的解</a><a href="atlas-c1151.html">Lipschitz条件</a><a href="atlas-c1154.html">Wronskian</a><a href="atlas-c1058.html">基解矩阵</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g063.html">动力系统</a></h2>
+<div class="nav-links"><a href="atlas-c0590.html">Lyapunov稳定</a><a href="atlas-c1059.html">平衡点</a><a href="atlas-c1060.html">相轨线</a><a href="atlas-c1063.html">极限环</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g034.html">收敛</a></h2>
+<div class="nav-links"><a href="atlas-c0645.html">序列收敛</a><a href="atlas-c0602.html">依测度收敛</a><a href="atlas-c1168.html">Lᵖ收敛</a><a href="atlas-c0693.html">弱收敛</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g035.html">紧性</a></h2>
+<div class="nav-links"><a href="atlas-c0655.html">紧集</a><a href="atlas-c0656.html">列紧集</a><a href="atlas-c0659.html">完全有界</a><a href="atlas-c0706.html">紧算子</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g014.html">完备性</a></h2>
+<div class="nav-links"><a href="atlas-c0648.html">完备度量空间</a><a href="atlas-c0664.html">Banach空间</a><a href="atlas-c0543.html">进完备模</a><a href="atlas-c1029.html">完备赋值域</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g078.html">线性算子</a></h2>
+<div class="nav-links"><a href="atlas-c0154.html">线性算子</a><a href="atlas-c0171.html">不变子空间</a><a href="atlas-c0174.html">幂零算子</a><a href="atlas-c0677.html">有界线性算子</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g032.html">谱</a></h2>
+<div class="nav-links"><a href="atlas-c0870.html">有限维算子的谱</a><a href="atlas-c0699.html">算子的谱</a><a href="atlas-c0705.html">谱半径</a><a href="atlas-c0702.html">点谱</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g072.html">伴随算子</a></h2>
+<div class="nav-links"><a href="atlas-c0231.html">伴随算子</a><a href="atlas-c0680.html">Hilbert伴随算子</a><a href="atlas-c0688.html">共轭算子</a><a href="atlas-c0232.html">自伴算子</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g049.html">共形映射</a></h2>
+<div class="nav-links"><a href="atlas-c1177.html">共形</a><a href="atlas-c0617.html">Möbius变换</a><a href="atlas-c1203.html">交比（依次送至∞、0、1）</a><a href="atlas-c1223.html">交比（依次送至0、1、∞）</a></div></div>
+
+<div class="nav-row"><h2><a href="atlas-g033.html">正交性</a></h2>
+<div class="nav-links"><a href="atlas-c0226.html">正交</a><a href="atlas-c0228.html">标准正交基</a><a href="atlas-c0229.html">正交补</a><a href="atlas-c0230.html">正交投影</a></div></div>
+
+</div>
+
+</section>
+</main>
+<footer class="wrap"><a href="about.html" style="float:none">关于 CuberDest Project</a>　v0.3 Preview · Tag 尚未冻结<a href="#">返回顶部 ↑</a></footer>
+</body></html>
