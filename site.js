@@ -33,6 +33,11 @@ const dialog=document.querySelector('dialog'), input=document.querySelector('#qu
 const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'')
 const [volume,branch,kind]=['volume','branch','kind'].map(id=>document.getElementById(id))
 let pool,loading
+const atlasTitles=new Map()
+function bookNumber(row){
+ if(row[3]!=='节'&&row[3]!=='证明'&&!/^m-[a-f0-9]{32} [A-Z0-9]{4}( |$)/.test(row[7]))return ''
+ return row[4].normalize('NFKC').match(/^\D*?(\d+(?:\.\d+)+)(?=\s|$)/)?.[1]||''
+}
 function choices(el,values){
  const old=el.value
  el.length=1
@@ -46,7 +51,8 @@ function loadIndex(){
   const script=document.createElement('script')
   script.src=local('search.js');script.onerror=fail
   script.onload=()=>{
-   pool=window.library.map(row=>[...row,norm(row.slice(2).join(' ')),norm(row[4]),norm(row[7])])
+   pool=window.library.map(row=>[...row,norm(row.slice(2).join(' ')),norm(row[4]),norm(row[7]),bookNumber(row)])
+   for(const row of pool)if(row[2]==='Atlas')atlasTitles.set(row[10],(atlasTitles.get(row[10])||0)+1)
    branches();choices(kind,pool.map(x=>x[3]));ok()
   }
   document.head.append(script)
@@ -60,7 +66,9 @@ function search(){
  if(!q&&!filters.some(Boolean)){results.textContent='试试 Vitali、完备性、7.4.10 或 ra-vitali';return}
  const hits=pool.filter(x=>filters.every((v,i)=>!v||x[i+1]===v)&&x[9].includes(q))
  const exact=x=>/^[a-z0-9]{4}$/.test(q)&&/^m-[a-f0-9]{32} [A-Z0-9]{4}( |$)/.test(x[7])&&x[7].split(' ')[1].toLowerCase()===q
- const score=x=>exact(x)?8:x[2]==='Atlas'&&x[10]===q?7:x[2]==='Atlas'&&x[7].split(' · ').some(alias=>norm(alias)===q)?6:q&&x[11].includes(q)?4:x[10]===q?3:x[10].includes(q)?2:norm(x[5]).includes(q)?1:0
+ const numeric=/^\d+(?:\.\d+)+$/.test(q)
+ const numberRank=x=>x[12]===q?(x[3]==='证明'?10:11):x[12].startsWith(q+'.')?9:0
+ const score=x=>exact(x)?12:(numeric&&numberRank(x))||(x[2]==='Atlas'&&x[10]===q?7:x[2]==='Atlas'&&x[7].split(' · ').some(alias=>norm(alias)===q)?6:q&&x[11].includes(q)?4:x[10]===q?3:x[10].includes(q)?2:norm(x[5]).includes(q)?1:0)
  if(q)hits.sort((a,b)=>score(b)-score(a))
  const note=document.createElement('p');note.textContent=hits.length+' 条结果';results.append(note)
  let cursor=0
@@ -72,7 +80,8 @@ function search(){
    const start=Math.max(0,norm(text).indexOf(q)-32)
    const path=exact(row)?'tag/'+q.toUpperCase()+'/':url
    a.setAttribute('href',location.pathname.includes('/tag/')?local(path):path)
-   a.textContent=(exact(row)?q.toUpperCase()+' · ':'')+title+'　·　'+area+(sec&&sec!==title?' / '+sec:'')
+   const place=area==='Atlas'&&atlasTitles.get(row[10])>1?area+' / '+type:area
+   a.textContent=(exact(row)?q.toUpperCase()+' · ':'')+title+'　·　'+place+(sec&&sec!==title?' / '+sec:'')
    p.textContent=(start?'…':'')+text.slice(start,start+104)+(text.length>start+104?'…':'')
    a.append(p);a.onclick=()=>{dialog.close();setTimeout(reveal,0)};results.append(a)
   }
